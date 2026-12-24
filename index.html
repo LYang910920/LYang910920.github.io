@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lu-Xing Yang 杨橹星 | Deakin University</title>
-<meta name="description" content="Lu-Xing Yang (Luxing Yang, 杨橹星) is a Senior Lecturer in Cybersecurity at the School of Information Technology, Deakin University, Melbourne. He works on cyber threat dynamics and intelligent defense: threat propagation in complex networks, dynamic attack–defense games and learning-based autonomous defense, using game theory, optimal control and reinforcement learning.">
+<meta name="description" content="Lu-Xing Yang (Luxing Yang, 杨橹星) is a Senior Lecturer in Cybersecurity at the School of Information Technology, Deakin University, Melbourne. He builds the mathematics of cyber defense: how threats spread through networks, how to outplay the attackers behind them, and how to bring systems back, using game theory, optimal control and reinforcement learning.">
 <meta name="author" content="Lu-Xing Yang">
 <link rel="alternate" hreflang="en" href="https://lyang910920.github.io/">
 <link rel="alternate" hreflang="zh-Hans" href="https://lyang910920.github.io/?lang=zh">
@@ -12,9 +12,9 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Lu-Xing Yang 杨橹星">
 <meta property="og:site_name" content="Lu-Xing Yang">
-<meta property="og:description" content="Senior Lecturer in Cybersecurity, School of Information Technology, Deakin University. He studies how cyber threats spread across networks and how to defend against them, using game theory, optimal control and reinforcement learning.">
+<meta property="og:description" content="Senior Lecturer in Cybersecurity, School of Information Technology, Deakin University. He builds the mathematics of cyber defense: how threats spread, how to outplay the attackers behind them, and how to bring systems back.">
 <meta property="og:url" content="https://lyang910920.github.io/">
-<meta property="og:image" content="https://lyang910920.github.io/assets/og.png?v=d93e9091">
+<meta property="og:image" content="https://lyang910920.github.io/assets/og.png?v=728ec8d4">
 <meta property="og:image:alt" content="Lu-Xing Yang 杨橹星, Senior Lecturer in Cybersecurity at Deakin University, beside a drawing of a network with infected and patched hosts">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@
 @font-face{font-family:"LXY Serif";src:url("assets/fonts/serif-roman.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
 @font-face{font-family:"LXY Serif";src:url("assets/fonts/serif-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
 @font-face{font-family:"LXY Sans";src:url("assets/fonts/sans.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
-@font-face{font-family:"LXY Serif SC";src:url("assets/fonts/serif-sc.woff2?v=93f5acef") format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+2E80-2FDF,U+3000-303F,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FE30-FE4F,U+FF00-FFEF}
+@font-face{font-family:"LXY Serif SC";src:url("assets/fonts/serif-sc.woff2?v=58342e8f") format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+2E80-2FDF,U+3000-303F,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FE30-FE4F,U+FF00-FFEF}
 @font-face{font-family:"LXY Serif SC";src:url("assets/fonts/serif-sc-name.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+661F,U+6768,U+6A79}
 
 /* ---------- Tokens ---------- */
@@ -299,17 +299,6 @@ abbr[title]{text-decoration:none;cursor:help}
 .lead{margin-top:.8rem;max-width:68ch;font-size:1.0625rem;line-height:1.65}
 :root[data-lang="zh"] .lead{line-height:1.9}
 
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:28px 0 0;padding:0;list-style:none;counter-reset:st}
-.step{position:relative;padding:16px 18px 16px 0}
-.step+.step{padding-left:18px;border-left:1px dashed var(--rule)}
-.step-ic{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--blue-w);color:var(--blue);font-size:1.25rem}
-.step:nth-child(2) .step-ic{background:var(--panel);color:var(--ink-2)}
-.step:nth-child(3) .step-ic{background:var(--crimson-w);color:var(--crimson)}
-.step:nth-child(4) .step-ic{background:var(--teal-w);color:var(--teal)}
-.step h4{margin-top:10px;font-family:var(--sans);font-size:.9375rem;font-weight:600;line-height:1.3}
-.step h4 span.n{color:var(--ink-3);font-weight:500;margin-right:6px;font-variant-numeric:lining-nums}
-.step p{margin-top:4px;font-family:var(--sans);font-size:.8438rem;line-height:1.5;color:var(--ink-2)}
-@media (max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.step:nth-child(3){padding-left:0;border-left:0}.step:nth-child(n+3){border-top:1px dashed var(--rule)}}
 
 /* Fig. 2: scan schedule */
 .fig2{margin-top:32px;padding:18px 20px 16px}
@@ -705,7 +694,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
   .sp .nd:nth-of-type(n+4):nth-of-type(-n+5){fill:var(--crimson);stroke:var(--crimson)}
   .js .rv{transition:none!important}
   .js .hero .intro>*,.js .hero .fig{animation:none!important}
-  .metric,.step,.fcard,.grant,.award,.qcard,.person,.ccard,.editor,.case,.fig2,.plate,.news-list li,.pub,.tl>li,.items>li,.si li,.lectures li,.theme>div:first-child{break-inside:avoid}
+  .metric,.fcard,.grant,.award,.qcard,.person,.ccard,.editor,.case,.fig2,.plate,.news-list li,.pub,.tl>li,.items>li,.si li,.lectures li,.theme>div:first-child{break-inside:avoid}
   h2,h3,h4,.side,.sub-h,.case-k,.focus-intro,.intro-line{break-after:avoid}
   .sec{padding-top:40px}
   .sec>.wrap{display:block}
@@ -769,7 +758,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
 .pub-note{line-height:1.5}
 @media (max-width:420px){.controls .seg{display:flex;flex:1 1 100%}.controls .seg button{flex:1 1 auto;padding:0 6px}}
 .cmp-h>span:first-child,.theme .q>span{text-wrap:balance}
-.qcard .how,.person .th,.urs li,.step p,.lectures .lq,.grant .gm,.review p,.ccard address{text-wrap:pretty}
+.qcard .how,.person .th,.urs li,.lectures .lq,.grant .gm,.review p,.ccard address{text-wrap:pretty}
 .side-note a,.fcard .rel a{white-space:nowrap}
 .tl>li:last-child::after{content:"";position:absolute;left:7px;top:calc(.42em + 14px);bottom:0;width:2px;background:var(--bg)}
 @media (max-width:360px){.brand{min-width:0;overflow:hidden}.brand>span{overflow:hidden;text-overflow:ellipsis}}
@@ -796,11 +785,37 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
 .ccard address{font-size:.9375rem}
 @media (min-width:861px){.glance,.side-note,.vstats,.review{max-width:none}}
 .glance li>.i{justify-self:center}
-.step:nth-child(2) .step-ic{background:color-mix(in srgb,var(--ink-2) 10%,var(--surface))}
 .gic,.aic,.series-ic,.lectures .lic{width:40px;height:40px;border-radius:10px;font-size:1.2rem}
 .award,.lectures li{grid-template-columns:40px minmax(0,1fr)}
 @media (min-width:561px){.grant{grid-template-columns:40px minmax(0,1fr) auto}.year-n{padding-top:6px}}
 @media (forced-colors:active){.sw,.cmp-key i,.cmp-bar,.vstats .bar,.seg button[aria-pressed="true"],.chip[aria-pressed="true"]{forced-color-adjust:none}}
+/* Five contributions */
+:root{--f1:#B23A2A;--f2:#94414A;--f3:#6A4B66;--f4:#3F5467;--f5:#145C64}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--f1:#EE8677;--f2:#E090A0;--f3:#C2A2CC;--f4:#94B6D2;--f5:#6CC2C4}}
+:root[data-theme="dark"]{--f1:#EE8677;--f2:#E090A0;--f3:#C2A2CC;--f4:#94B6D2;--f5:#6CC2C4}
+.five-h{margin-top:clamp(32px,3.4vw,44px)}
+.five{position:relative;margin:0;padding:0 0 0 22px;list-style:none}
+.five::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(var(--f1),var(--f2) 25%,var(--f3) 50%,var(--f4) 75%,var(--f5))}
+.fv{display:grid;grid-template-columns:minmax(0,10rem) minmax(0,1fr);gap:0 26px;padding:16px 0;scroll-margin-top:80px}
+.fv+.fv{border-top:1px solid var(--rule-2)}
+.fv h4{font-weight:300;font-size:1.75rem;line-height:1.15;letter-spacing:-.015em;color:var(--c)}
+:root[data-lang="zh"] .fv h4{letter-spacing:.06em}
+.fv-q{margin-top:5px;font-size:.9375rem;line-height:1.4;color:var(--ink-3);font-style:italic;text-wrap:balance}
+:root[data-lang="zh"] .fv-q{font-style:normal;word-break:keep-all;overflow-wrap:anywhere}
+.fv-b p{text-wrap:pretty}
+.fv-r{margin-top:7px;font-family:var(--sans);font-size:.8125rem;line-height:1.6;color:var(--ink-3)}
+.fv-r a{white-space:nowrap}
+.fv-go{margin-left:12px;font-weight:600;color:var(--c);text-decoration:none}.fv-go:hover{color:var(--c);text-decoration:underline}.fv-go .i{margin-left:3px}
+.chip[data-filter][style]:not([aria-pressed="true"]){color:var(--c)}
+.th-no i{margin-left:.5em;font-style:normal;color:var(--ink-3);font-weight:500}
+.fcard.wide{-webkit-column-span:all;column-span:all}
+@media (min-width:760px){.fcard.wide{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto auto auto 1fr;gap:0 24px}.fcard.wide .ill{grid-area:1/1/3/2;align-self:start;margin:2px 0 0}.fcard.wide h4{grid-area:1/2}.fcard.wide>p:not(.rel){grid-area:2/2/5/3}.fcard.wide .chips{grid-area:3/1;margin-top:0}.fcard.wide .rel{grid-area:4/1}}
+.fz-rec .sv{fill:none;stroke:var(--teal);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.fz-rec .in{fill:none;stroke:var(--crimson);stroke-width:1.4;stroke-dasharray:4 4;opacity:.75}
+.fz-rec .nb circle{fill:var(--surface);stroke:var(--teal);stroke-width:1.6}
+.fz-rec .nt{fill:var(--teal);font-weight:600}
+@media (max-width:640px){.five{padding-left:16px}.fv{grid-template-columns:minmax(0,1fr);gap:8px 0;padding:14px 0}.fv-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}.fv h4{font-size:1.5rem}.fv-q{margin-top:0}}
+@media print{.fv{break-inside:avoid}.fv-go{display:none}}
 </style>
 <noscript><style>.tools,.controls,.filters,.copy,.try,.panel.net,.panel.plot{display:none}.panel.cmp{border-top:0}@media (max-width:61.25em){.top .wrap{flex-wrap:wrap;height:auto}.nav{flex-wrap:wrap;gap:4px 14px}.nav>a,.nav>a.wide{display:inline}}</style></noscript>
 <script type="application/ld+json">
@@ -810,7 +825,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
   "url": "https://lyang910920.github.io/",
   "name": "Lu-Xing Yang 杨橹星",
   "inLanguage": ["en", "zh-Hans"],
-  "dateModified": "2026-12-23T00:00:00+11:00",
+  "dateModified": "2026-12-24T00:00:00+11:00",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://lyang910920.github.io/#person",
@@ -818,7 +833,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
     "alternateName": ["杨橹星", "Luxing Yang", "Lu Xing Yang", "Yang Lu-Xing", "Yang Luxing", "L.-X. Yang"],
     "givenName": "Lu-Xing",
     "familyName": "Yang",
-    "description": "Senior Lecturer in Cybersecurity at the School of Information Technology, Deakin University, working on cyber threat dynamics and intelligent defense.",
+    "description": "Senior Lecturer in Cybersecurity at the School of Information Technology, Deakin University, building the mathematics of cyber defense: how threats spread, how to outplay the attackers behind them, and how to bring systems back.",
     "jobTitle": "Senior Lecturer in Cybersecurity",
     "worksFor": {"@type": "CollegeOrUniversity", "name": "Deakin University", "url": "https://www.deakin.edu.au/"},
     "affiliation": {"@type": "Organization", "name": "School of Information Technology, Deakin University"},
@@ -840,7 +855,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
       "Best Poster Award, AsiaCCS 2024",
       "Top 40 early career researchers in Australia, The Australian's Research Magazine, 2021"
     ],
-    "knowsAbout": ["Cybersecurity", "Cyber threat dynamics", "Attack-defense games", "Game theory", "Differential games", "Optimal control", "Impulsive control", "Complex networks", "Reinforcement learning", "Multi-agent reinforcement learning", "Malware propagation", "Rumor control", "Disinformation", "Advanced persistent threats", "Large language models for security"]
+    "knowsAbout": ["Cybersecurity", "Cyber threat dynamics", "Attack-defense games", "Game theory", "Differential games", "Optimal control", "Impulsive control", "Complex networks", "Reinforcement learning", "Multi-agent reinforcement learning", "Malware propagation", "Recovery from cyberattacks", "Ransomware", "Social engineering", "Rumor control", "Disinformation", "Advanced persistent threats", "Large language models for security"]
   }
 }
 </script>
@@ -964,8 +979,8 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         </p>
       </div>
       <p class="statement" style="--k:3">
-        <span class="en">My research gives defenders a mathematical basis for deciding when, where and how hard to act against threats that spread through networks.</span>
-        <span class="zh" lang="zh-Hans">威胁在网络里扩散时，防御方该在<span class="nw">什么时候</span>、<span class="nw">在哪里</span>、用多大力度出手？<span class="ib">我的研究为这些决定提供数学依据。</span></span>
+        <span class="en">I build the mathematics of <span class="nw">cyber defense:</span> how threats spread, how to outplay the attackers behind them, and how to bring <span class="nw">systems back.</span></span>
+        <span class="zh" lang="zh-Hans"><span class="ib">我为网络防御建立数学理论：</span><span class="ib">怎样止住威胁蔓延，</span><span class="ib">怎样战胜攻击者，</span><span class="ib">怎样在失守之后恢复。</span></span>
       </p>
       <ul class="links" style="--k:4">
         <li><a class="primary" href="mailto:y.luxing@deakin.edu.au"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span class="en">Email</span><span class="zh" lang="zh-Hans">邮箱</span></a></li>
@@ -976,11 +991,11 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
       </ul>
       <p class="try" style="--k:4"><a href="#fig" id="try-game"><span class="pi" aria-hidden="true"><svg class="i"><use href="#i-play"/></svg></span><span class="en">How close can you get to the best patching schedule? <span class="nw">Try it in Fig.&nbsp;1</span></span><span class="zh" lang="zh-Hans">换你来防守，能离优化方案多近？<span class="nw">在图&nbsp;1 里试试</span></span></a></p>
       <p class="statement-2" style="--k:5">
-        <span class="en">My work covers malware, advanced persistent threats, social engineering and rumors. In each case the defender has incomplete information and limited resources, and the attacker adapts. To work out what the defender should do, I combine complex network dynamics, game theory and optimal control with single- and multi-agent reinforcement learning.</span>
-        <span class="zh" lang="zh-Hans">研究对象有恶意软件、高级持续性威胁、社会工程攻击和谣言。防御方往往信息不全、资源有限，攻击者还会不断调整做法，我关心的是这时该怎样决策。方法上以复杂网络动力学、博弈论和最优控制为基础，结合强化学习和多智能体强化学习。</span>
+        <span class="en">My work covers malware, advanced persistent threats, ransomware, social engineering and rumors. In each case the attacker adapts, and the defender, seeing only part of the picture and with limited resources, has to decide when, where and how hard to act. I give those decisions a mathematical basis, combining complex network dynamics, game theory and optimal control with single- and multi-agent reinforcement learning.</span>
+        <span class="zh" lang="zh-Hans">研究对象有恶意软件、高级持续性威胁、勒索软件、社会工程攻击和谣言。攻击者会不断调整做法，防御方只看得到一部分情况，资源也有限，却要决定什么时候、在哪里、用多大力度出手。我把复杂网络动力学、博弈论、最优控制和强化学习、多智能体强化学习结合起来，为这些决定提供数学依据。</span>
       </p>
       <p class="mission" style="--k:5"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg><span><span class="en">I am strongly committed to cybersecurity research that holds up mathematically and works in practice, and to training the researchers who will take it further.</span><span class="zh" lang="zh-Hans">我致力于做数学上严谨、实际中用得上的网络安全研究，也重视培养能把这些工作继续推进的研究者。</span></span></p>
-      <p class="now-line" style="--k:6"><svg class="i" aria-hidden="true"><use href="#i-step"/></svg><span><span class="now-k"><span class="en">Now</span><span class="zh" lang="zh-Hans">当前</span></span> <span class="en">I am working on piecewise-constant games, where each decision is held until the next update (HOLD), and on multi-agent reinforcement learning. I apply both to cyber attack and defense and to containing rumors and disinformation. I am also combining large language models with cybersecurity and game theory. </span><span class="zh" lang="zh-Hans">我主要在做分段常数（HOLD）博弈，即每条命令都保持到下次更新，同时研究多智能体强化学习。两者用于网络攻防，也用于遏制谣言和虚假信息。另一个重点是把大语言模型和网络安全、博弈论结合起来。</span><a class="now-go" href="#focus"><span class="en">Current focus</span><span class="zh" lang="zh-Hans">当前研究重心</span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a></span></p>
+      <p class="now-line" style="--k:6"><svg class="i" aria-hidden="true"><use href="#i-step"/></svg><span><span class="now-k"><span class="en">Now</span><span class="zh" lang="zh-Hans">当前</span></span> <span class="en">I am working on recovery while the attacker is still inside: machines, data, services, and AI models trained by many organizations together. Alongside it I develop piecewise-constant (HOLD) games, where each decision is held until the next update, multi-agent reinforcement learning, and the use of language models and game theory in security. </span><span class="zh" lang="zh-Hans">重点是恢复：攻击者还没离开时，怎样让机器、数据、服务，以及多家机构共同训练的人工智能模型恢复过来。同时在做分段常数（HOLD）博弈，即每条命令都保持到下次更新，也研究多智能体强化学习，并把大语言模型和网络安全、博弈论结合起来。</span><a class="now-go" href="#focus"><span class="en">Current focus</span><span class="zh" lang="zh-Hans">当前研究重心</span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a></span></p>
       <ul class="creds" style="--k:7">
         <li><svg class="i" aria-hidden="true"><use href="#i-star"/></svg><a href="https://research.com/u/lu-xing-yang"><span class="en">Research.com Best Computer Science Scientists 2026</span><span class="zh" lang="zh-Hans">入选 Research.com 2026 全球最佳计算机科学家榜单</span></a></li>
         <li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg><span class="en">IEEE Senior Member</span><span class="zh" lang="zh-Hans">IEEE 高级会员</span></li>
@@ -1142,14 +1157,14 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
     </div>
     <div class="body prose rv">
       <p class="en">I am a Senior Lecturer in the School of Information Technology at Deakin University, Melbourne. I received my PhD in Computer Science from Chongqing University in 2015. I held research positions at Imperial College London and Delft University of Technology, came to Deakin in 2018 as an Alfred Deakin Postdoctoral Research Fellow, and joined the faculty in 2019.</p>
-      <p class="en">My research on cyber threat dynamics and intelligent defense covers threat propagation in complex networks, dynamic attack–defense games, rumor control and learning-based autonomous defense. The methods come from complex network dynamics, game theory, optimal control, and single- and multi-agent reinforcement learning. For advanced persistent threats (APTs), I developed the first node-level epidemic models of attack–defense dynamics and derived defense strategies from optimal control and differential games. I introduced impulsive control theory into cyber-warfare modeling, and gave the first rigorous analysis of two viruses competing on a network with general, nonlinear infection rates. Because the competing viruses can be malware, opinions or products, that analysis applies to malware suppression, rumor containment and word-of-mouth marketing.</p>
+      <p class="en">My research began with how computer viruses spread, and in thirteen years it has grown into a theory of defense for machines, people and AI. It draws on complex network dynamics, game theory, optimal control, and single- and multi-agent reinforcement learning. For advanced persistent threats (APTs), I developed the first node-level epidemic models of attack–defense dynamics and derived defense strategies from optimal control and differential games. I introduced impulsive control theory into cyber-warfare modeling, and gave the first rigorous analysis of two viruses competing on a network with general, nonlinear infection rates. Because the competing viruses can be malware, opinions or products, that analysis applies to malware suppression, rumor containment and word-of-mouth marketing. Recovery has run through this work since 2019, from repair and quarantine to backup, and it is now my main focus: bringing systems back while the attacker is still inside.</p>
       <p class="en">I have published more than 100 papers, in journals including IEEE TIFS, TDSC, TKDE, TSMC, TNSE and TCSS, and more than ten at CORE A*/A conferences such as IJCAI and AsiaCCS. As a chief investigator, I have secured over AUD 1.2 million in research funding. I am an IEEE Senior Member and an Academic Editor of <i>PLOS ONE</i>. Research.com named me among its Best Computer Science Scientists 2026, and in 2021 <i>The Australian</i>, the national newspaper, listed me in its <i>Research Magazine</i> among the country’s top 40 early career researchers.</p>
 
-      <p class="en">Public services, businesses and households now depend on networks, and how a defender spends limited resources determines how far an attack can reach. My aim is to give those decisions a rigorous basis, and to mentor the students who will carry the work forward.</p>
+      <p class="en">Public services, businesses and households now depend on networks, and how a defender spends limited resources determines how far an attack can reach and how soon people get their services back. My aim is to give those decisions a rigorous basis, and to mentor the students who will carry the work forward.</p>
       <p class="zh" lang="zh-Hans">杨橹星，澳大利亚迪肯大学（Deakin University）信息技术学院高级讲师（Senior Lecturer，相当于北美副教授）。2015 年在重庆大学获得计算机科学博士学位，曾在英国帝国理工学院和荷兰代尔夫特理工大学做研究，2018 年到迪肯大学任 Alfred Deakin 博士后研究员，2019 年起任教。</p>
-      <p class="zh" lang="zh-Hans">他的研究方向是网络空间威胁演化与智能防御，具体包括：威胁在复杂网络中的传播与风险演化，动态攻防博弈与资源有限时的协同防御，谣言控制建模，以及把机理模型和学习方法结合起来的自主防御。用到的方法有复杂网络动力学、博弈论、最优控制、强化学习和多智能体强化学习。他率先建立了高级持续性威胁（APT）攻防的节点级传播模型，并提出了基于最优控制和微分博弈的 APT 防御策略。他把脉冲控制理论引入了网络战建模。对两种病毒在网络上的竞争传播，他首次在感染率为一般非线性函数的情形下给出了严格分析；这里的“病毒”可以是相互竞争的恶意软件、观点或产品，因此这些结果可用于恶意软件抑制、谣言遏制和口碑营销。</p>
+      <p class="zh" lang="zh-Hans">他的研究从计算机病毒怎样传播起步，十三年来发展成贯通机器、人和人工智能的防御理论，用到的方法有复杂网络动力学、博弈论、最优控制、强化学习和多智能体强化学习。他率先建立了高级持续性威胁（APT）攻防的节点级传播模型，并提出了基于最优控制和微分博弈的 APT 防御策略。他把脉冲控制理论引入了网络战建模。对两种病毒在网络上的竞争传播，他首次在感染率为一般非线性函数的情形下给出了严格分析；这里的“病毒”可以是相互竞争的恶意软件、观点或产品，因此这些结果可用于恶意软件抑制、谣言遏制和口碑营销。从 2019 年的修复，到后来的隔离和备份，恢复一直是他研究的一条主线，现在更是重点：攻击者还没离开，怎样让系统恢复过来。</p>
       <p class="zh" lang="zh-Hans">已发表论文 100 余篇，包括 IEEE TIFS、TDSC、TKDE（均为 CCF A 类）、TSMC、TNSE、TCSS 等期刊论文，以及 IJCAI、AsiaCCS 等 CORE A*/A 类会议论文 10 余篇。作为主要研究者（Chief Investigator，CI），他获得的科研经费超过 120 万澳元。现为 IEEE 高级会员、<i>PLOS ONE</i> 学术编辑。2026 年入选 Research.com 全球最佳计算机科学家榜单（Best Computer Science Scientists 2026）；2021 年入选《澳大利亚人报》（The Australian）Research Magazine 评选的澳大利亚 40 位顶尖青年学者。</p>
-      <p class="zh" lang="zh-Hans">公共服务、企业和家庭都已离不开网络，防御方怎样使用有限的资源，关系到攻击能扩散多远。他致力于为这类决策提供严谨的依据，也重视培养能把这项工作继续推进的学生。</p>
+      <p class="zh" lang="zh-Hans">公共服务、企业和家庭都已离不开网络，防御方怎样使用有限的资源，关系到攻击能扩散多远，也关系到人们多久能重新用上服务。他致力于为这类决策提供严谨的依据，也重视培养能把这项工作继续推进的学生。</p>
     </div>
   </div>
 </section>
@@ -1161,22 +1176,63 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
       <p class="sec-no" aria-hidden="true">02</p>
       <h2 class="sec-h" id="h-research"><span class="en">Research</span><span class="zh" lang="zh-Hans">研究方向</span></h2>
       <ul class="toc">
+        <li><a href="#contributions"><span class="en">Five contributions</span><span class="zh" lang="zh-Hans">五项贡献</span></a></li>
         <li><a href="#focus"><span class="en">Current focus</span><span class="zh" lang="zh-Hans">当前研究重心</span></a></li>
-        <li><a href="#themes"><span class="en">Approach and long-standing themes</span><span class="zh" lang="zh-Hans">研究思路与长期方向</span></a></li>
+        <li><a href="#themes"><span class="en">Long-standing themes</span><span class="zh" lang="zh-Hans">长期研究方向</span></a></li>
         <li><a href="#questions"><span class="en">Six defense questions</span><span class="zh" lang="zh-Hans">六个防御问题</span></a></li>
       </ul>
     </div>
     <div class="body">
       <div class="rv">
         <h3 class="lead-h"><span class="en">Cyber threat dynamics and intelligent defense</span><span class="zh" lang="zh-Hans">网络空间威胁演化<wbr>与智能防御</span></h3>
-        <p class="lead en">I study how malware, advanced persistent threats, social engineering and malicious information evolve across computer networks, the Internet of Things and online social platforms, and how network structure, individual behavior and attack–defense strategies together determine the security outcome. The models build on complex network dynamics, game theory and control theory, combined with data-driven learning and artificial intelligence. Threat modeling, dynamic risk assessment, strategic resource allocation and adaptive defense are handled as linked steps. The aim is defense that is interpretable, grounded in theory and practical to deploy when information is incomplete, resources are limited and adversaries keep changing.</p>
-        <p class="lead zh" lang="zh-Hans">恶意软件、高级持续性威胁、社会工程攻击和恶意信息，会在计算机网络、物联网和在线社交平台上传播。威胁怎样演化，由网络结构、个体行为和攻防双方的策略共同决定；我研究其中的规律，也研究怎样有效防御。方法上以复杂网络动力学、博弈论和控制理论为基础，结合数据驱动的学习和人工智能，从威胁传播建模做起，延伸到动态风险评估、攻防策略优化和自适应防御。防御方往往信息不全、资源有限，攻击者也在不断调整做法，安全决策就要在这样的条件下作出。我希望给出的防御方法讲得清机理，有理论依据，在实际中也能执行。</p>
+        <p class="lead en">Hospitals, power, payments and public debate all run on networks. When one fails, everyone feels it. Defenders have too much to protect, too little time, and an opponent who is watching. I turn that fight into equations, so the defender’s next move rests on proof.</p>
+        <p class="lead zh" lang="zh-Hans">医院、电力、支付和舆论都离不开网络，一处失守，人人受影响。防守的人要保护的太多，时间太少，对手还在盯着。我把这场较量写成方程，让每一步应对都有定理可依。</p>
       </div>
+
+      <h3 class="part-h five-h" id="contributions"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg><span class="en">Five contributions</span><span class="zh" lang="zh-Hans">五项贡献</span></h3>
+      <ol class="five rv">
+        <li class="fv" id="c-networks" style="--c:var(--f1)">
+          <div class="fv-h"><h4><span class="en">Networks</span><span class="zh" lang="zh-Hans">网络</span></h4><p class="fv-q"><span class="en">How threats spread</span><span class="zh" lang="zh-Hans">威胁怎样扩散</span></p></div>
+          <div class="fv-b"><p><span class="en">Whether a virus dies out or takes hold is written in the wiring of the network. My models follow every machine and link, reduce the outcome to a single number, and show how rewiring it stops an outbreak. I also gave the first theory of two viruses competing under general, nonlinear infection rates, and it holds for rival opinions and products.</span><span class="zh" lang="zh-Hans">一种病毒是自行消亡还是蔓延开来，早已写在网络的连接方式里。我的模型跟踪每一台机器、每一条连接，从中算出一个数，就能判定结局，也能指出怎样调整网络来止住蔓延。两种病毒争夺同一个网络，谁会留下？我最早给出了适用于一般非线性感染率的严格答案；换成相互竞争的观点或产品，这套理论同样成立。</span></p><p class="fv-r"><span class="en"><a href="#plos-2015">PLOS ONE 2015</a>, <a href="#tnse-2018">IEEE TNSE 2018</a>, <a href="#amm-2026">Appl. Math. Model. 2027</a></span><span class="zh" lang="zh-Hans"><a href="#plos-2015">PLOS ONE 2015</a>、<a href="#tnse-2018">IEEE TNSE 2018</a>、<a href="#amm-2026">Appl. Math. Model. 2027</a></span><a class="fv-go" href="#publications" data-go="networks"><span class="en">All 6 papers</span><span class="zh" lang="zh-Hans">全部 6 篇</span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a></p></div>
+        </li>
+        <li class="fv" id="c-adversaries" style="--c:var(--f2)">
+          <div class="fv-h"><h4><span class="en">Adversaries</span><span class="zh" lang="zh-Hans">对手</span></h4><p class="fv-q"><span class="en">How to beat an opponent who adapts</span><span class="zh" lang="zh-Hans">怎样战胜<wbr>会应变的攻击者</span></p></div>
+          <div class="fv-b"><p><span class="en">An advanced persistent threat can hide for months and answer every move the defender makes. I built the first models that follow this contest machine by machine, solved it as a game, and was the first to show where limited resources should go once the intruder is found. The game now has a third player: the malicious insider.</span><span class="zh" lang="zh-Hans">高级持续性威胁（APT）能潜伏几个月，防守方每走一步，它都跟着变招。我率先建立了精确到每一台主机的攻防模型，也最早回答了一个关键问题：发现入侵以后，有限的力量该投到哪里。我把攻防当作一场博弈来求解，如今又把内鬼列为第三方。</span></p><p class="fv-r"><span class="en"><a href="#tifs-2019">IEEE TIFS 2019</a>, <a href="#tdsc-2020">IEEE TDSC 2020</a>, <a href="#tifs-2026">IEEE TIFS 2026</a></span><span class="zh" lang="zh-Hans"><a href="#tifs-2019">IEEE TIFS 2019</a>、<a href="#tdsc-2020">IEEE TDSC 2020</a>、<a href="#tifs-2026">IEEE TIFS 2026</a></span><a class="fv-go" href="#publications" data-go="adversaries"><span class="en">All 6 papers</span><span class="zh" lang="zh-Hans">全部 6 篇</span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a></p></div>
+        </li>
+        <li class="fv" id="c-people" style="--c:var(--f3)">
+          <div class="fv-h"><h4><span class="en">People</span><span class="zh" lang="zh-Hans">人</span></h4><p class="fv-q"><span class="en">How attackers win people over</span><span class="zh" lang="zh-Hans">攻击怎样<wbr>利用人心</span></p></div>
+          <div class="fv-b"><p><span class="en">The easiest way into a system is often a person. I bring human behavior into the mathematics of security, modeling malware that wins its victim’s trust, rumors that feed on emotion, and propaganda wars between rivals. The results tell organizations how to combine patching with training, and platforms when to step in and how hard.</span><span class="zh" lang="zh-Hans">攻破一个系统，突破口往往是人。我把人的判断写进网络安全的数学模型，用来对付先骗取信任再下手的恶意软件、靠情绪死灰复燃的谣言和你来我往的宣传战。打补丁和培训员工怎样配合，平台何时出手、用多大力度，<span class="nw">都有了答案。</span></span></p><p class="fv-r"><span class="en"><a href="#tifs-2024a">IEEE TIFS 2024</a>, <a href="#tifs-2025">IEEE TIFS 2025</a>, <a href="#tkde-2026">IEEE TKDE 2026</a></span><span class="zh" lang="zh-Hans"><a href="#tifs-2024a">IEEE TIFS 2024</a>、<a href="#tifs-2025">IEEE TIFS 2025</a>、<a href="#tkde-2026">IEEE TKDE 2026</a></span><a class="fv-go" href="#publications" data-go="people"><span class="en">All 9 papers</span><span class="zh" lang="zh-Hans">全部 9 篇</span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a></p></div>
+        </li>
+        <li class="fv" id="c-action" style="--c:var(--f4)">
+          <div class="fv-h"><h4><span class="en">Action</span><span class="zh" lang="zh-Hans">行动</span></h4><p class="fv-q"><span class="en">How to make the best plan work</span><span class="zh" lang="zh-Hans">让最好的方案<wbr>真正能执行</span></p></div>
+          <div class="fv-b"><p><span class="en">On paper the best defense changes every second, and no team can work that way. I introduced impulsive control to cyber-warfare modeling, so that a plan becomes a few well-timed actions. I now solve games where each decision holds until the next. With reinforcement learning, the defense keeps improving while it runs.</span><span class="zh" lang="zh-Hans">理论上最好的防御每一秒都在变，没有哪个团队跟得上。我把脉冲控制引入网络战建模，防守方只需看准时机出手几次；现在又建立新的博弈模型，每个决定下达后保持一段时间，到点再更新。再加上强化学习，防御越用越强。</span></p><p class="fv-r"><span class="en"><a href="#tifs-2023">IEEE TIFS 2023</a>, <a href="#tifs-2024b">IEEE TIFS 2024</a>, <a href="#cose-2025">Computers &amp; Security 2025</a></span><span class="zh" lang="zh-Hans"><a href="#tifs-2023">IEEE TIFS 2023</a>、<a href="#tifs-2024b">IEEE TIFS 2024</a>、<a href="#cose-2025">Computers &amp; Security 2025</a></span><a class="fv-go" href="#publications" data-go="action"><span class="en">All 9 papers</span><span class="zh" lang="zh-Hans">全部 9 篇</span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a></p></div>
+        </li>
+        <li class="fv" id="c-recovery" style="--c:var(--f5)">
+          <div class="fv-h"><h4><span class="en">Recovery</span><span class="zh" lang="zh-Hans">恢复</span></h4><p class="fv-q"><span class="en">How to come back with the attacker still inside</span><span class="zh" lang="zh-Hans">攻击者还在，<wbr>怎样重新站起来</span></p></div>
+          <div class="fv-b"><p><span class="en">Some attacks will always get through. I am turning recovery into a defense in its own right: bringing machines, data and services back while the intruder is still inside, in the order that serves people soonest and strips the attacker of leverage. I am doing the same for AI models trained by many organizations together: when a partner turns hostile or withdraws its data, the model must be repaired and kept running.</span><span class="zh" lang="zh-Hans">总有攻击会得手。我正在把恢复本身变成一种防御：入侵者还没赶走，就按最好的次序恢复机器、数据和服务，让大家尽早用上，让攻击者失去筹码。多家机构共同训练的人工智能模型也面临同样的问题：一旦有参与方作恶或撤回数据，模型既要纠正，又不能停用。</span></p><p class="fv-r"><span class="en"><a href="#tsmc-2021">IEEE TSMC 2021</a>, <a href="#tnse-2021">IEEE TNSE 2021</a>, <span class="nw">and current work</span></span><span class="zh" lang="zh-Hans"><a href="#tsmc-2021">IEEE TSMC 2021</a>、<a href="#tnse-2021">IEEE TNSE 2021</a>，<span class="nw">以及正在进行的工作</span></span><a class="fv-go" href="#publications" data-go="recovery"><span class="en">All 4 papers</span><span class="zh" lang="zh-Hans">全部 4 篇</span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a></p></div>
+        </li>
+      </ol>
 
       <div class="focus card rv" id="focus">
         <h3 class="focus-k part-h"><span class="pulse" aria-hidden="true"></span><span class="en">Current focus</span><span class="zh" lang="zh-Hans">当前研究重心</span></h3>
-        <p class="focus-intro"><span class="en">These directions grow out of the three long-standing themes below.</span><span class="zh" lang="zh-Hans">这些是我眼下在做的研究，都是从后面三个长期方向延伸出来的。</span></p>
         <ul class="fgrid">
+          <li class="fcard wide">
+            <svg class="ill fz-rec anim" viewBox="0 0 280 122" role="img" aria-label="Service drops when an attack succeeds and returns step by step as items are restored in order, while the attacker is still inside" data-zh="攻击得手后服务中断，按次序恢复后逐级回升，这期间攻击者仍在网络里">
+              <path class="s-rule" d="M12 22h256" stroke-width="1" stroke-dasharray="3 4"/>
+              <path class="in" d="M58 98H268"/>
+              <path class="sv draw" pathLength="100" style="--len:100" d="M12 22H58V80H108V60H158V41H208V22H268"/>
+              <g class="nb"><circle cx="108" cy="70" r="8"/><circle cx="158" cy="50.5" r="8"/><circle cx="208" cy="31.5" r="8"/></g>
+              <text class="lab nt" x="108" y="73.6" text-anchor="middle">1</text><text class="lab nt" x="158" y="54.1" text-anchor="middle">2</text><text class="lab nt" x="208" y="35.1" text-anchor="middle">3</text>
+              <g class="travel-x" style="--dx:204px;animation-duration:5s"><circle class="f-att" cx="60" cy="98" r="3.6"/></g>
+              <text class="lab" x="12" y="15"><tspan class="en">service</tspan><tspan class="zh" lang="zh-Hans">服务</tspan></text>
+              <text class="lab f-att-t" x="52" y="66" text-anchor="end"><tspan class="en">attack</tspan><tspan class="zh" lang="zh-Hans">攻击得手</tspan></text>
+              <text class="lab f-att-t" x="163" y="114" text-anchor="middle"><tspan class="en">attacker still inside</tspan><tspan class="zh" lang="zh-Hans">攻击者仍在网络里</tspan></text>
+            </svg>
+            <h4><span class="en">Recovery while the attacker is still inside</span><span class="zh" lang="zh-Hans">攻击者还没离开时的恢复</span></h4>
+            <p><span class="en">A hospital’s systems go down, and the intruder is still in the network. Restore a machine too early and it is taken again; wait too long and patients go without care. I work out which machines, data and services should come back first, when the team should return to a host it has already cleaned, and how each step can weaken an extortionist’s hand. AI models trained by many organizations together raise the same question: how to undo what a hostile partner put in, or honor a partner’s wish to withdraw its data, while the model stays in service.</span><span class="zh" lang="zh-Hans">医院的系统被攻破，入侵者还在网络里。机器恢复得太早，会再次被拿下；恢复得太晚，病人就看不上病。我研究哪些机器、数据和服务应该先回来，清理过的主机什么时候要再回头检查，每一步怎样削弱勒索者的筹码。多家机构共同训练的人工智能模型，也有同样的难题：有参与方暗中使坏，或者想撤回自己的数据，怎样清除它留下的影响，又不让模型停下来。</span></p>
+            <ul class="chips"><li class="chip-s"><span class="en">Order of recovery</span><span class="zh" lang="zh-Hans">恢复次序</span></li><li class="chip-s"><span class="en">Ransomware</span><span class="zh" lang="zh-Hans">勒索软件</span></li><li class="chip-s"><span class="en">Jointly trained AI</span><span class="zh" lang="zh-Hans">多方训练的人工智能</span></li></ul>
+            <p class="rel"><span class="en">Related papers: </span><span class="zh" lang="zh-Hans">相关论文：</span><a href="#tifs-2019">IEEE TIFS 2019</a><span class="en"> (repair), </span><span class="zh" lang="zh-Hans">（修复）；</span><a href="#tsmc-2021">IEEE TSMC 2021</a><span class="en"> (quarantine and recovery), </span><span class="zh" lang="zh-Hans">（隔离与恢复）；</span><a href="#tnse-2021">IEEE TNSE 2021</a><span class="en"> (backup and recovery)</span><span class="zh" lang="zh-Hans">（备份与恢复）</span></p>
+          </li>
           <li class="fcard">
             <svg class="ill fz-hold anim" viewBox="0 -8 280 124" role="img" aria-label="A command held constant between update times while the network state keeps changing" data-zh="两次更新之间命令保持不变，网络状态继续变化">
               <path class="s-rule" d="M12 98h256" stroke-width="1"/>
@@ -1192,7 +1248,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
               <path class="st" d="M200 18h12"/><text class="lab" x="216" y="21"><tspan class="en">state</tspan><tspan class="zh" lang="zh-Hans">网络状态</tspan></text>
             </svg>
             <h4><span class="en">Piecewise-constant (HOLD) games and their extensions</span><span class="zh" lang="zh-Hans">分段常数（HOLD）博弈及其扩展</span></h4>
-            <p><span class="en">An administrator might recompute the isolation level once a minute; devices hold each value until the next one arrives, while infection and recovery carry on. I study games built on such held commands, in which several actions draw on one shared response capacity. How long each command is held and what each side knows at each update shape the risk that follows and the cost that accumulates. In our IEEE TKDE 2026 paper on rumors, simulations on real social-network contacts compare schedules held between updates with the best constant action. During the intervention, the held schedules keep sharing and emotion lower with over one fifth less resource; after it ends, constant action leaves less sharing. <a href="#fig">Fig.&nbsp;1</a> at the top of this page shows a one-defender version. HOLD needs only six commands, and no other schedule that updates every 25 steps with the same total effort costs less.</span><span class="zh" lang="zh-Hans">比如，管理员每分钟重新算一次隔离强度，设备收到后照着执行，等下一条命令到了再调整，这一分钟里感染和恢复照常发生。我研究的分段常数博弈就建立在这种“下达一次、保持一段时间”的命令上，而且几种处置手段要共用有限的响应能力。命令保持多久再更新，更新时双方各自掌握了哪些信息，都会改变后面的风险和累计成本。在我们关于谣言的 IEEE TKDE 2026 论文里，用真实社交网络接触数据做的仿真比较了两种方案：一种定期更新、两次更新之间保持不变，另一种全程不变（取其中最优的）。干预期间，前一种的谣言转发和情绪水平更低，资源还节省五分之一以上；干预结束以后，后一种的转发反而更少。本页顶部的<a href="#fig">图&nbsp;1</a> 演示了只有一个防御方的情形：分段常数方案只下六条命令，总投入相同、同样每 25 步更新一次的方案里，没有一种比它成本更低。</span></p>
+            <p><span class="en">Security teams work in rounds: set a level of isolation, hold it, look again, set the next. I build attack–defense games in this same form. Every decision holds until the next update, and several actions share one response capacity, so the plan that comes out is one a team can carry out. In our IEEE TKDE 2026 paper on rumors, tested on real social-network contacts, plans of this kind kept sharing and emotion lower during the intervention than the best constant action, with over one fifth less resource. The paper also shows how emotion brings a rumor back once the intervention ends. You can try a one-defender version in <a href="#fig">Fig.&nbsp;1</a> at the top of this page. HOLD needs only six commands, and no other schedule that updates every 25 steps with the same total effort costs less.</span><span class="zh" lang="zh-Hans">安全团队的工作是一轮一轮的：定下隔离强度，执行一段时间，看看情况，再定下一轮。我研究的分段常数博弈就是照这个样子建的：每个决定保持到下次更新，几种处置手段共用有限的响应能力，所以算出来的方案，团队能照着执行。在我们关于谣言的 IEEE TKDE 2026 论文里，用真实社交网络接触数据做的仿真表明，干预期间，这样的方案比最好的恒定方案把谣言转发和情绪压得更低，资源还省五分之一以上。论文还揭示了情绪怎样让谣言在干预结束后卷土重来。本页顶部的<a href="#fig">图&nbsp;1</a> 可以动手试一试只有一个防御方的情形：分段常数方案只下六条命令，总投入相同、同样每 25 步更新一次的方案里，没有一种比它成本更低。</span></p>
             <ul class="chips"><li class="chip-s"><span class="en">Piecewise-constant games</span><span class="zh" lang="zh-Hans">分段常数博弈</span></li><li class="chip-s"><span class="en">Zero-order hold</span><span class="zh" lang="zh-Hans">零阶保持</span></li><li class="chip-s"><span class="en">Shared capacity</span><span class="zh" lang="zh-Hans">共享响应能力</span></li></ul>
             <p class="rel"><span class="en">Related papers: </span><span class="zh" lang="zh-Hans">相关论文：</span><a href="#amm-2026">Appl. Math. Model. 2027</a><span class="en"> (shared-capacity defense)</span><span class="zh nw" lang="zh-Hans">（共享响应能力下的防御）</span><span class="en">, </span><span class="zh" lang="zh-Hans">；</span><a href="#tkde-2026">IEEE TKDE 2026</a><span class="en"> (rumor interventions held constant between updates)</span><span class="zh nw" lang="zh-Hans">（两次更新之间保持不变的谣言干预）</span></p>
           </li>
@@ -1228,7 +1284,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
               <text class="lab-b f-def" x="224" y="104" text-anchor="middle"><tspan class="en">Blue</tspan><tspan class="zh" lang="zh-Hans">蓝方</tspan></text>
             </svg>
             <h4><span class="en">Disinformation and bilateral cyber warfare</span><span class="zh" lang="zh-Hans">信息战与双边网络战</span></h4>
-            <p><span class="en">HOLD games and multi-agent learning can also be used to contain rumors and disinformation in information warfare. In the bilateral setting each side attacks the other’s network and defends its own. The propaganda war game in our 2024 IEEE TIFS paper is one example: each side pushes its messages into the other’s network and counters the opponent’s messages at home. I am extending both methods to these two-sided contests.</span><span class="zh" lang="zh-Hans">分段常数博弈和多智能体学习也可以用来遏制信息战中的谣言和虚假信息。双边的情形里，每一方都在攻击对方网络，同时守住自己的网络。我们 2024 年 IEEE TIFS 论文里的宣传战就是一例：每一方把自己的信息推向对方人群，同时在本地反宣传。我正把这两类方法扩展到这种双边对抗。</span></p>
+            <p><span class="en">Information war runs both ways: each side attacks the other’s network while it defends its own. In our 2024 IEEE TIFS paper, each side pushes its messages into the other’s network and counters the opponent’s messages at home. I am bringing HOLD games and multi-agent learning into these two-sided contests, to contain rumors and disinformation.</span><span class="zh" lang="zh-Hans">信息战是双向的：每一方都在攻击对方的网络，同时守住自己的网络。我们 2024 年的 IEEE TIFS 论文研究的就是这样的宣传战：每一方把自己的信息推向对方人群，同时在本地反宣传。我正把分段常数博弈和多智能体学习用到这种双边对抗里，遏制谣言和虚假信息。</span></p>
             <ul class="chips"><li class="chip-s"><span class="en">Rumors and disinformation</span><span class="zh" lang="zh-Hans">谣言与虚假信息</span></li><li class="chip-s"><span class="en">Information warfare</span><span class="zh" lang="zh-Hans">信息战</span></li><li class="chip-s"><span class="en">Bilateral cyber warfare</span><span class="zh" lang="zh-Hans">双边网络战</span></li></ul>
             <p class="rel"><span class="en">Related papers: </span><span class="zh" lang="zh-Hans">相关论文：</span><a href="#tifs-2024a">IEEE TIFS 2024</a>, <a href="#tcss-2025">IEEE TCSS 2025</a>, <a href="#tnse-2024">IEEE TNSE 2024</a>, <a href="#tkde-2026">IEEE TKDE 2026</a></p>
           </li>
@@ -1252,32 +1308,19 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
           </li>
         </ul>
         <div class="urs" id="under-review">
-          <p class="ur-h"><svg class="i" aria-hidden="true"><use href="#i-review"/></svg><span class="en">Under review: the questions behind five manuscripts</span><span class="zh" lang="zh-Hans">在审稿件：五篇论文要回答的问题</span></p>
+          <p class="ur-h"><svg class="i" aria-hidden="true"><use href="#i-review"/></svg><span class="en">What the papers under review ask</span><span class="zh" lang="zh-Hans">在审论文研究的问题</span></p>
           <ul>
             <li><span class="en">Patches travel over their own delivery network. Where should patch sources sit relative to malware exposure, and when does replanning at each update pay off?</span><span class="zh" lang="zh-Hans">补丁沿着自己的分发网络传播。考虑到哪些主机最容易接触恶意软件，补丁源该放在哪里？每次更新都重新规划，什么时候才划算？</span> <span class="ur-v">IEEE TNSE</span></li>
-            <li><span class="en">Recovery commands take effect only after a delay, and the attacker spreads one budget over several channels. How much recovery capacity guarantees that compromise keeps shrinking?</span><span class="zh" lang="zh-Hans">恢复命令要过一段时间才生效，攻击方又把一份预算分给几条攻击渠道。要准备多大的恢复能力，才能保证失陷主机持续减少？</span> <span class="ur-v"><abbr title="IEEE Transactions on Control of Network Systems">IEEE TCNS</abbr></span></li>
-            <li><span class="en">Recovery takes time, and each responder can serve only some of the hosts. Which compromised hosts should be restored first?</span><span class="zh" lang="zh-Hans">恢复需要时间，每名处置人员又只能处理部分主机。该先恢复哪些失陷主机？</span> <span class="ur-v">IEEE TDSC</span></li>
             <li><span class="en">Risk runs on two clocks: time since a host was last renewed and time since it was compromised. How should one budget be split between proactive renewal and reactive removal?</span><span class="zh" lang="zh-Hans">风险取决于两个时间：主机上次更新后过了多久，被入侵后又过了多久。一份预算该怎样在主动更新和事后清除之间分配？</span> <span class="ur-v"><abbr title="IEEE Transactions on Control of Network Systems">IEEE TCNS</abbr></span></li>
             <li><span class="en">Each side splits limited capacity between attacking its rival and keeping its own services running. How should that split change over a campaign?</span><span class="zh" lang="zh-Hans">每一方的能力都有限，既要攻击对方，又要维持自己的服务。整场对抗中，这两方面的分配该怎样<span class="nw">随时间调整？</span></span> <span class="ur-v">Ann. Oper. Res.</span></li>
+            <li><span class="en">Recovery commands take effect only after a delay, and the attacker spreads one budget over several channels. How much recovery capacity guarantees that compromise keeps shrinking?</span><span class="zh" lang="zh-Hans">恢复命令要过一段时间才生效，攻击方又把一份预算分给几条攻击渠道。要准备多大的恢复能力，才能保证失陷主机持续减少？</span> <span class="ur-v"><abbr title="IEEE Transactions on Control of Network Systems">IEEE TCNS</abbr></span></li>
+            <li><span class="en">Recovery takes time, and each responder can serve only some of the hosts while the intruder keeps moving. Which hosts should be restored first, and when should the team come back to them?</span><span class="zh" lang="zh-Hans">恢复需要时间，每名处置人员只能处理部分主机，入侵者还在继续活动。该先恢复哪些主机，什么时候再回头处理它们？</span></li>
+            <li><span class="en">Ransomware locks the data and names a price, while users wait for their services. In what order should data and services come back, so that users wait least and the attacker has the least to bargain with?</span><span class="zh" lang="zh-Hans">勒索软件锁住数据、开出价码，用户还在等着用服务。数据和服务该按什么次序恢复，才能让用户等得最少，让攻击者的筹码最小？</span> <span class="ur-v">IEEE TDSC</span></li>
           </ul>
         </div>
       </div>
 
-      <h3 class="part-h ap-h" id="themes"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg><span class="en">Approach and long-standing themes</span><span class="zh" lang="zh-Hans">研究思路与长期方向</span></h3>
-      <ol class="steps rv" aria-label="Approach" data-zh="研究思路">
-        <li class="step"><span class="step-ic" aria-hidden="true"><svg class="i"><use href="#i-net"/></svg></span>
-          <h4><span class="n">1</span> <span class="en">Model the spread</span><span class="zh" lang="zh-Hans">刻画传播</span></h4>
-          <p><span class="en">Epidemic and opinion dynamics on networks: who can infect whom, and how fast.</span><span class="zh" lang="zh-Hans">在网络上建立传播模型：谁能感染谁，传得多快。</span></p></li>
-        <li class="step"><span class="step-ic" aria-hidden="true"><svg class="i"><use href="#i-chart"/></svg></span>
-          <h4><span class="n">2</span> <span class="en">Analyze the dynamics</span><span class="zh" lang="zh-Hans">分析演化</span></h4>
-          <p><span class="en">Thresholds and <span class="nw">long-run</span> behavior: when a threat dies out and when it persists.</span><span class="zh" lang="zh-Hans">传播阈值和长期行为：威胁什么时候消退，什么时候一直存在。</span></p></li>
-        <li class="step"><span class="step-ic" aria-hidden="true"><svg class="i"><use href="#i-scale"/></svg></span>
-          <h4><span class="n">3</span> <span class="en">Plan the response</span><span class="zh" lang="zh-Hans">制定对策</span></h4>
-          <p><span class="en">Optimal control and games: when, where and how hard to intervene against an attacker who adapts.</span><span class="zh" lang="zh-Hans">最优控制与博弈：对手会调整时，什么时候、对谁、用多大力度出手。</span></p></li>
-        <li class="step"><span class="step-ic" aria-hidden="true"><svg class="i"><use href="#i-chip"/></svg></span>
-          <h4><span class="n">4</span> <span class="en">Learn from data</span><span class="zh" lang="zh-Hans">从数据中学习</span></h4>
-          <p><span class="en">Reinforcement learning when the model is uncertain and only part of the network is visible.</span><span class="zh" lang="zh-Hans">模型不准、只看得到部分网络时，用强化学习改进策略。</span></p></li>
-      </ol>
+      <h3 class="part-h ap-h" id="themes"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg><span class="en">Long-standing themes</span><span class="zh" lang="zh-Hans">长期研究方向</span></h3>
 
       <figure class="fig2 card rv" aria-labelledby="fig2-cap">
         <p class="fig2-key" aria-hidden="true"><span class="en"><span class="nw"><b class="f-def-t">Blue</b>: defender’s daily scan</span>&nbsp;· <span class="nw"><b class="f-att-t2">red</b>: attacker’s activity</span></span><span class="zh" lang="zh-Hans"><span class="nw"><b class="f-def-t">蓝色</b>：防御方每天的扫描</span>&nbsp;· <span class="nw"><b class="f-att-t2">红色</b>：攻击方的活动</span></span></p>
@@ -1318,7 +1361,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
               <circle class="nd" cx="126" cy="94" r="6" style="--d:1.75s"/>
               <circle class="nd" cx="150" cy="60" r="6" style="--d:2.2s"/>
             </svg>
-            <span class="th-no"><span class="en">Theme 1</span><span class="zh" lang="zh-Hans">方向一</span></span>
+            <span class="th-no"><span class="en">Theme 1 <i>Networks · People</i></span><span class="zh" lang="zh-Hans">方向一 <i>网络 · 人</i></span></span>
           </div>
           <div>
             <h4><span class="en">Threat propagation and risk dynamics in complex networks</span><span class="zh" lang="zh-Hans">复杂网络中的威胁传播与风险演化</span></h4>
@@ -1359,7 +1402,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
               <text class="lab" x="110" y="117" text-anchor="middle"><tspan class="en">patch</tspan><tspan class="zh" lang="zh-Hans">修补</tspan></text>
               <text class="lab" x="18" y="18"><tspan class="en">compromise</tspan><tspan class="zh" lang="zh-Hans">失陷程度</tspan></text>
             </svg>
-            <span class="th-no"><span class="en">Theme 2</span><span class="zh" lang="zh-Hans">方向二</span></span>
+            <span class="th-no"><span class="en">Theme 2 <i>Adversaries · Action · Recovery</i></span><span class="zh" lang="zh-Hans">方向二 <i>对手 · 行动 · 恢复</i></span></span>
           </div>
           <div>
             <h4><span class="en">Dynamic attack–defense games and resource-constrained cooperative defense</span><span class="zh" lang="zh-Hans">动态攻防博弈与资源约束下的协同防御</span></h4>
@@ -1395,7 +1438,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
               <text class="lab" x="104" y="108"><tspan class="en">act</tspan><tspan class="zh" lang="zh-Hans">执行</tspan></text>
               <text class="lab-b c-teal-f" x="84" y="66" text-anchor="middle"><tspan class="en">learn</tspan><tspan class="zh" lang="zh-Hans">学习</tspan></text>
             </svg>
-            <span class="th-no"><span class="en">Theme 3</span><span class="zh" lang="zh-Hans">方向三</span></span>
+            <span class="th-no"><span class="en">Theme 3 <i>Action</i></span><span class="zh" lang="zh-Hans">方向三 <i>行动</i></span></span>
           </div>
           <div>
             <h4><span class="en">Model-informed learning for trustworthy autonomous defense</span><span class="zh" lang="zh-Hans">机理与学习融合的可信自主防御</span></h4>
@@ -1462,7 +1505,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
 
 <!-- ===================== Publications =====================
      To add a paper, copy one <li class="pub"> block into the right year.
-     data-topics takes one or more of: apt malware info learning platform  -->
+     data-topics takes one or more of: networks adversaries people action recovery  -->
 <section class="sec" id="publications" aria-labelledby="h-pubs">
   <div class="wrap">
     <div class="side">
@@ -1481,17 +1524,17 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
 <p class="vstats-cap"><span class="en">The 23 papers listed here, by venue (all IEEE Transactions except “Other”).</span><span class="zh" lang="zh-Hans">本页所列 23 篇论文的期刊分布（除“其他”外均为 IEEE Transactions）。</span></p>
       <div class="review">
         <p class="review-k"><svg class="i" aria-hidden="true"><use href="#i-review"/></svg><span class="en">Under review</span><span class="zh" lang="zh-Hans">在审稿件</span></p>
-        <p><span class="en">Manuscripts at IEEE TDSC, <abbr title="IEEE Transactions on Control of Network Systems">IEEE TCNS</abbr> (two), IEEE TNSE, Annals of Operations Research and other journals, and two submissions to WWW 2027. <a href="#under-review">Current focus</a> lists the questions behind five of them.</span><span class="zh" lang="zh-Hans">投往 IEEE TDSC、TCNS（两篇）、TNSE、Annals of Operations Research 等期刊的稿件，以及两篇 WWW 2027 投稿。其中五篇研究的问题，列在<a href="#under-review">当前研究重心</a>里。</span></p>
+        <p><span class="en">Manuscripts at IEEE TDSC, <abbr title="IEEE Transactions on Control of Network Systems">IEEE TCNS</abbr> (two), IEEE TNSE, Annals of Operations Research and other journals, and two submissions to WWW 2027. <a href="#under-review">Current focus</a> lists the questions the journal papers ask.</span><span class="zh" lang="zh-Hans">投往 IEEE TDSC、TCNS（两篇）、TNSE、Annals of Operations Research 等期刊的稿件，以及两篇 WWW 2027 投稿。其中期刊稿件研究的问题，列在<a href="#under-review">当前研究重心</a>里。</span></p>
       </div>
     </div>
     <div class="body">
-      <div class="filters" role="group" aria-label="Filter publications by topic" data-zh="按主题筛选论文">
+      <div class="filters" role="group" aria-label="Filter publications by contribution" data-zh="按五项贡献筛选论文">
         <button type="button" class="chip" data-filter="all" aria-pressed="true"><span class="en">All</span><span class="zh" lang="zh-Hans">全部</span><span class="n">23</span></button>
-        <button type="button" class="chip" data-filter="apt" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg><span class="en">APT and insider threats</span><span class="zh" lang="zh-Hans">APT 与内部威胁</span><span class="n">7</span></button>
-        <button type="button" class="chip" data-filter="malware" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-bug"/></svg><span class="en">Malware</span><span class="zh" lang="zh-Hans">恶意软件</span><span class="n">9</span></button>
-        <button type="button" class="chip" data-filter="info" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-msg"/></svg><span class="en">Rumors and social engineering</span><span class="zh" lang="zh-Hans">谣言与社会工程攻击</span><span class="n">6</span></button>
-        <button type="button" class="chip" data-filter="learning" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-chip"/></svg><span class="en">Learning-based defense</span><span class="zh" lang="zh-Hans">基于学习的防御</span><span class="n">2</span></button>
-        <button type="button" class="chip" data-filter="platform" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span class="en">Online platforms</span><span class="zh" lang="zh-Hans">在线平台</span><span class="n">2</span></button>
+        <button type="button" class="chip" data-filter="networks" aria-pressed="false" style="--c:var(--f1)"><span class="en">Networks</span><span class="zh" lang="zh-Hans">网络</span><span class="n">6</span></button>
+        <button type="button" class="chip" data-filter="adversaries" aria-pressed="false" style="--c:var(--f2)"><span class="en">Adversaries</span><span class="zh" lang="zh-Hans">对手</span><span class="n">6</span></button>
+        <button type="button" class="chip" data-filter="people" aria-pressed="false" style="--c:var(--f3)"><span class="en">People</span><span class="zh" lang="zh-Hans">人</span><span class="n">9</span></button>
+        <button type="button" class="chip" data-filter="action" aria-pressed="false" style="--c:var(--f4)"><span class="en">Action</span><span class="zh" lang="zh-Hans">行动</span><span class="n">9</span></button>
+        <button type="button" class="chip" data-filter="recovery" aria-pressed="false" style="--c:var(--f5)"><span class="en">Recovery</span><span class="zh" lang="zh-Hans">恢复</span><span class="n">4</span></button>
       </div>
 
       <p class="pub-key"><sup>†</sup> <span class="en">PhD student I supervised</span><span class="zh" lang="zh-Hans">我指导的博士生</span></p>
@@ -1499,7 +1542,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year first">
           <h3 class="year-n">2027</h3>
           <ol class="plist">
-            <li class="pub" id="amm-2026" data-topics="malware">
+            <li class="pub" id="amm-2026" data-topics="networks">
               <a class="pub-t" href="https://doi.org/10.1016/j.apm.2026.117375"><span class="nw">Compromise-age</span> malware dynamics and <span class="nw">shared-capacity</span> defense on directed <span class="nw">networks<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Xiaofan Yang, <b>Lu-Xing Yang</b></p>
               <p class="pub-v"><span class="venue alt">AMM</span><i>Applied Mathematical Modelling</i>, vol. 163, 117375, 2027</p>
@@ -1510,22 +1553,22 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2026</h3>
           <ol class="plist">
-            <li class="pub" id="tkde-2026" data-topics="info">
+            <li class="pub" id="tkde-2026" data-topics="people action">
               <a class="pub-t" href="https://doi.org/10.1109/TKDE.2026.3758806">Rumor Rebound and Emotional Persistence: <span class="nw">Update-Constrained</span> Mitigation on Multilayer <span class="nw">Networks<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a"><b>Lu-Xing Yang</b>, Qingyi Zhu, Chenquan Gan, Gang Li</p>
               <p class="pub-v"><span class="venue">TKDE</span><i>IEEE Transactions on Knowledge and Data Engineering</i>, <span class="en">early access, 2026</span><span class="zh" lang="zh-Hans">已在线发表（Early Access），2026</span></p>
             </li>
-            <li class="pub" id="tdsc-2026" data-topics="apt">
+            <li class="pub" id="tdsc-2026" data-topics="people">
               <span class="pub-t">A Stackelberg Differential Game Framework for <span class="nw">Cost-Effective</span> Promotion of Employee Security Compliance</span>
               <p class="pub-a">Yang Qin, Xiaofan Yang, <b>Lu-Xing Yang</b>, Yushu Zhang, Tianqing Zhu, Gang Li</p>
               <p class="pub-v"><span class="venue">TDSC</span><i>IEEE Transactions on Dependable and Secure Computing</i>, <span class="en">to appear</span><span class="zh" lang="zh-Hans">录用待刊</span></p>
             </li>
-            <li class="pub" id="tifs-2026" data-topics="apt">
+            <li class="pub" id="tifs-2026" data-topics="adversaries">
               <a class="pub-t" href="https://doi.org/10.1109/TIFS.2026.3675443">Mitigating <span class="nw">Insider-Facilitated</span> Advanced Persistent Threat: A <span class="nw">Three-Player</span> Differential Game <span class="nw">Approach<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Yang Qin, <b>Lu-Xing Yang</b>, Xiaofan Yang, Gang Li, Robin Doss</p>
               <p class="pub-v"><span class="venue">TIFS</span><i>IEEE Transactions on Information Forensics and Security</i>, vol. 21, <span class="nw">pp. 3153–3168</span>, 2026</p>
             </li>
-            <li class="pub" id="tcss-2026" data-topics="malware">
+            <li class="pub" id="tcss-2026" data-topics="networks">
               <a class="pub-t" href="https://doi.org/10.1109/TCSS.2025.3635013">Attack <span class="nw">Graph-Epidemic</span> Hybrid Modeling for Mitigating Cyber Threats <span class="nw">Propagation<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Mousa Tayseer Jafar<sup>†</sup>, Wei Ren, <b>Lu-Xing Yang</b>, Gang Li</p>
               <p class="pub-v"><span class="venue">TCSS</span><i>IEEE Transactions on Computational Social Systems</i>, vol. 13, no. 2, <span class="nw">pp. 2288–2307</span>, 2026</p>
@@ -1536,23 +1579,23 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2025</h3>
           <ol class="plist">
-            <li class="pub" id="tifs-2025" data-topics="info malware">
+            <li class="pub" id="tifs-2025" data-topics="people action">
               <a class="pub-t" href="https://doi.org/10.1109/TIFS.2025.3630005">Modeling and Mitigating Social Engineering Malware: Integrating <span class="nw">Malware-Opinion</span> Dynamics With Optimal Impulse Control <span class="nw">Approaches<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Xiaojuan Cheng<sup>†</sup>, <b>Lu-Xing Yang</b>, Gang Li, Zenan Ma, Tianqing Zhu, Lidan Wang, Shukai Duan</p>
               <p class="pub-v"><span class="venue">TIFS</span><i>IEEE Transactions on Information Forensics and Security</i>, vol. 20, <span class="nw">pp. 12231–12244</span>, 2025</p>
               <p class="pub-note"><svg class="i" aria-hidden="true"><use href="#i-award"/></svg><span class="en">IEEE Signal Processing Society Paper Spotlight, January 2026</span><span class="zh" lang="zh-Hans">入选 IEEE 信号处理学会 Paper Spotlight（2026 年 1 月）</span></p>
             </li>
-            <li class="pub" id="tcss-2025" data-topics="info">
+            <li class="pub" id="tcss-2025" data-topics="people action">
               <a class="pub-t" href="https://doi.org/10.1109/TCSS.2024.3522889">Impulse Strategies for Suppressing Cyber Propaganda With <span class="nw">Awareness<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Xiaojuan Cheng<sup>†</sup>, <b>Lu-Xing Yang</b>, Qingyi Zhu, Chenquan Gan, Gang Li</p>
               <p class="pub-v"><span class="venue">TCSS</span><i>IEEE Transactions on Computational Social Systems</i>, vol. 12, no. 5, <span class="nw">pp. 2685–2695</span>, 2025</p>
             </li>
-            <li class="pub" id="tnse-2025" data-topics="info">
+            <li class="pub" id="tnse-2025" data-topics="people">
               <a class="pub-t" href="https://doi.org/10.1109/TNSE.2025.3556927">Mitigating Social Engineering Attacks Through <span class="nw">Cost-Effective</span> Security Awareness Training <span class="nw">Policy<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Yang Qin, Xiaofan Yang, <b>Lu-Xing Yang</b>, Kaifan Huang</p>
               <p class="pub-v"><span class="venue">TNSE</span><i>IEEE Transactions on Network Science and Engineering</i>, vol. 12, no. 4, <span class="nw">pp. 3145–3158</span>, 2025</p>
             </li>
-            <li class="pub" id="cose-2025" data-topics="malware learning">
+            <li class="pub" id="cose-2025" data-topics="action">
               <a class="pub-t" href="https://doi.org/10.1016/j.cose.2024.104186">An innovative practical roadmap for optimal control strategies in malware propagation through the integration of RL with <span class="nw">MPC<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Mousa Tayseer Jafar<sup>†</sup>, <b>Lu-Xing Yang</b>, Gang Li</p>
               <p class="pub-v"><span class="venue alt">C&amp;S</span><i>Computers &amp; Security</i>, vol. 148, 104186, 2025</p>
@@ -1563,23 +1606,23 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2024</h3>
           <ol class="plist">
-            <li class="pub" id="tifs-2024a" data-topics="info">
+            <li class="pub" id="tifs-2024a" data-topics="people action">
               <a class="pub-t" href="https://doi.org/10.1109/TIFS.2024.3468903"><span class="nw">Cost-Effective</span> Hybrid Control Strategies for Dynamical Propaganda War <span class="nw">Game<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Xiaojuan Cheng<sup>†</sup>, <b>Lu-Xing Yang</b>, Qingyi Zhu, Chenquan Gan, Xiaofan Yang, Gang Li</p>
               <p class="pub-v"><span class="venue">TIFS</span><i>IEEE Transactions on Information Forensics and Security</i>, vol. 19, <span class="nw">pp. 9789–9802</span>, 2024</p>
               <p class="pub-note"><svg class="i" aria-hidden="true"><use href="#i-trophy"/></svg><span class="en">Nominated for Cybersecurity Best Paper 2025</span><span class="zh" lang="zh-Hans">获 Cybersecurity Best Paper 2025 提名</span></p>
             </li>
-            <li class="pub" id="tifs-2024b" data-topics="malware learning">
+            <li class="pub" id="tifs-2024b" data-topics="action recovery">
               <a class="pub-t" href="https://doi.org/10.1109/TIFS.2024.3463965">Minimizing Malware Propagation in Internet of Things Networks: An Optimal Control Using Feedback Loop <span class="nw">Approach<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Mousa Tayseer Jafar<sup>†</sup>, <b>Lu-Xing Yang</b>, Gang Li, Qingyi Zhu, Chenquan Gan</p>
               <p class="pub-v"><span class="venue">TIFS</span><i>IEEE Transactions on Information Forensics and Security</i>, vol. 19, <span class="nw">pp. 9682–9697</span>, 2024</p>
             </li>
-            <li class="pub" id="tsmc-2024" data-topics="platform">
+            <li class="pub" id="tsmc-2024" data-topics="people">
               <a class="pub-t" href="https://doi.org/10.1109/TSMC.2024.3379408"><span class="nw">Cost-Effective</span> Company Response Policy for Product <span class="nw">Co-Creation</span> in <span class="nw">Company-Sponsored</span> Online <span class="nw">Community<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Jiamin Hu, <b>Lu-Xing Yang</b>, Xiaofan Yang, Kaifan Huang, Gang Li, Yong Xiang</p>
               <p class="pub-v"><span class="venue">TSMC</span><i>IEEE Transactions on Systems, Man, and Cybernetics: Systems</i>, vol. 54, no. 7, <span class="nw">pp. 4494–4506</span>, 2024</p>
             </li>
-            <li class="pub" id="tnse-2024" data-topics="info">
+            <li class="pub" id="tnse-2024" data-topics="people action">
               <a class="pub-t" href="https://doi.org/10.1109/TNSE.2023.3331333">Mitigating the Impact of a False Message Through Sequential Release of Clarifying <span class="nw">Messages<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Kaifan Huang, Xiaofan Yang, <b>Lu-Xing Yang</b>, Ye Zhu, Gang Li</p>
               <p class="pub-v"><span class="venue">TNSE</span><i>IEEE Transactions on Network Science and Engineering</i>, vol. 11, no. 2, <span class="nw">pp. 1785–1798</span>, 2024</p>
@@ -1590,7 +1633,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2023</h3>
           <ol class="plist">
-            <li class="pub" id="tifs-2023" data-topics="apt">
+            <li class="pub" id="tifs-2023" data-topics="adversaries action">
               <a class="pub-t" href="https://doi.org/10.1109/TIFS.2023.3284564">Impulsive Artificial Defense Against Advanced Persistent <span class="nw">Threat<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Hao Sun, Xiaofan Yang, <b>Lu-Xing Yang</b>, Kaifan Huang, Gang Li</p>
               <p class="pub-v"><span class="venue">TIFS</span><i>IEEE Transactions on Information Forensics and Security</i>, vol. 18, <span class="nw">pp. 3506–3516</span>, 2023</p>
@@ -1601,7 +1644,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2022</h3>
           <ol class="plist">
-            <li class="pub" id="tsmc-2022" data-topics="platform">
+            <li class="pub" id="tsmc-2022" data-topics="people">
               <a class="pub-t" href="https://doi.org/10.1109/TSMC.2021.3096008">Effective Multiplatform Advertising <span class="nw">Policy<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a">Kaifan Huang, <b>Lu-Xing Yang</b>, Xiaofan Yang, Yuan Yan Tang</p>
               <p class="pub-v"><span class="venue">TSMC</span><i>IEEE Transactions on Systems, Man, and Cybernetics: Systems</i>, vol. 52, no. 7, <span class="nw">pp. 4483–4493</span>, 2022</p>
@@ -1612,12 +1655,12 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2021</h3>
           <ol class="plist">
-            <li class="pub" id="tsmc-2021" data-topics="apt">
+            <li class="pub" id="tsmc-2021" data-topics="adversaries recovery">
               <a class="pub-t" href="https://doi.org/10.1109/TSMC.2019.2956860">Effective Quarantine and Recovery Scheme Against Advanced Persistent <span class="nw">Threat<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a"><b>Lu-Xing Yang</b>, Pengdeng Li, Xiaofan Yang, Yong Xiang, Frank Jiang, Wanlei Zhou</p>
               <p class="pub-v"><span class="venue">TSMC</span><i>IEEE Transactions on Systems, Man, and Cybernetics: Systems</i>, vol. 51, no. 10, <span class="nw">pp. 5977–5991</span>, 2021</p>
             </li>
-            <li class="pub" id="tnse-2021" data-topics="apt">
+            <li class="pub" id="tnse-2021" data-topics="adversaries recovery">
               <a class="pub-t" href="https://doi.org/10.1109/TNSE.2020.3040247">Defense Against Advanced Persistent Threat Through Data Backup and <span class="nw">Recovery<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a"><b>Lu-Xing Yang</b>, Kaifan Huang, Xiaofan Yang, Yushu Zhang, Yong Xiang, Yuan Yan Tang</p>
               <p class="pub-v"><span class="venue">TNSE</span><i>IEEE Transactions on Network Science and Engineering</i>, vol. 8, no. 3, <span class="nw">pp. 2001–2013</span>, 2021</p>
@@ -1628,7 +1671,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2020</h3>
           <ol class="plist">
-            <li class="pub" id="tdsc-2020" data-topics="apt">
+            <li class="pub" id="tdsc-2020" data-topics="adversaries">
               <a class="pub-t" href="https://doi.org/10.1109/TDSC.2018.2858786">A Risk Management Approach to Defending Against the Advanced Persistent <span class="nw">Threat<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a"><b>Lu-Xing Yang</b>, Pengdeng Li, Xiaofan Yang, Yuan Yan Tang</p>
               <p class="pub-v"><span class="venue">TDSC</span><i>IEEE Transactions on Dependable and Secure Computing</i>, vol. 17, no. 6, <span class="nw">pp. 1163–1172</span>, 2020</p>
@@ -1639,7 +1682,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2019</h3>
           <ol class="plist">
-            <li class="pub" id="tifs-2019" data-topics="apt">
+            <li class="pub" id="tifs-2019" data-topics="adversaries recovery">
               <a class="pub-t" href="https://doi.org/10.1109/TIFS.2018.2885251">Effective Repair Strategy Against Advanced Persistent Threat: A Differential Game <span class="nw">Approach<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a"><b>Lu-Xing Yang</b>, Pengdeng Li, Yushu Zhang, Xiaofan Yang, Yong Xiang, Wanlei Zhou</p>
               <p class="pub-v"><span class="venue">TIFS</span><i>IEEE Transactions on Information Forensics and Security</i>, vol. 14, no. 7, <span class="nw">pp. 1713–1728</span>, 2019</p>
@@ -1650,7 +1693,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2018</h3>
           <ol class="plist">
-            <li class="pub" id="tnse-2018" data-topics="malware">
+            <li class="pub" id="tnse-2018" data-topics="networks">
               <a class="pub-t" href="https://doi.org/10.1109/TNSE.2017.2734075">A <span class="nw">Bi-Virus</span> Competing Spreading Model with Generic Infection <span class="nw">Rates<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a"><b>Lu-Xing Yang</b>, Xiaofan Yang, Yuan Yan Tang</p>
               <p class="pub-v"><span class="venue">TNSE</span><i>IEEE Transactions on Network Science and Engineering</i>, vol. 5, no. 1, <span class="nw">pp. 2–13</span>, 2018</p>
@@ -1661,7 +1704,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2016</h3>
           <ol class="plist">
-            <li class="pub" id="physa-2016" data-topics="malware">
+            <li class="pub" id="physa-2016" data-topics="networks action">
               <a class="pub-t" href="https://doi.org/10.1016/j.physa.2016.01.026">The optimal dynamic immunization under a controlled heterogeneous <span class="nw">node-based</span> SIRS <span class="nw">model<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a"><b>Lu-Xing Yang</b>, Moez Draief, Xiaofan Yang</p>
               <p class="pub-v"><span class="venue alt">Phys. A</span><i>Physica A: Statistical Mechanics and its Applications</i>, vol. 450, <span class="nw">pp. 403–415</span>, 2016</p>
@@ -1672,7 +1715,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2015</h3>
           <ol class="plist">
-            <li class="pub" id="plos-2015" data-topics="malware">
+            <li class="pub" id="plos-2015" data-topics="networks">
               <a class="pub-t" href="https://doi.org/10.1371/journal.pone.0134507">The Impact of the Network Topology on the Viral Prevalence: A <span class="nw">Node-Based</span> <span class="nw">Approach<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a"><b>Lu-Xing Yang</b>, Moez Draief, Xiaofan Yang</p>
               <p class="pub-v"><span class="venue alt">PLOS</span><i>PLOS ONE</i>, vol. 10, no. 7, e0134507, 2015</p>
@@ -1683,7 +1726,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
         <li class="year">
           <h3 class="year-n">2013</h3>
           <ol class="plist">
-            <li class="pub" id="amc-2013" data-topics="malware">
+            <li class="pub" id="amc-2013" data-topics="networks">
               <a class="pub-t" href="https://doi.org/10.1016/j.amc.2013.02.031">Epidemics of computer viruses: A <span class="nw">complex-network</span> <span class="nw">approach<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></a>
               <p class="pub-a"><b>Lu-Xing Yang</b>, Xiaofan Yang, Jiming Liu, Qingyi Zhu, Chenquan Gan</p>
               <p class="pub-v"><span class="venue alt">AMC</span><i>Applied Mathematics and Computation</i>, vol. 219, no. 16, <span class="nw">pp. 8705–8717</span>, 2013</p>
@@ -2035,7 +2078,7 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
   /* ---------------- Language ---------------- */
   var TITLES = { en: "Lu-Xing Yang 杨橹星 | Deakin University", zh: "杨橹星 Lu-Xing Yang | 迪肯大学" };
   var descMeta = document.querySelector('meta[name="description"]');
-  var DESC = { en: descMeta ? descMeta.getAttribute("content") : "", zh: "杨橹星，澳大利亚迪肯大学信息技术学院网络安全高级讲师。他研究恶意软件、高级持续性威胁和谣言怎样在网络中扩散，以及防御方该怎样应对，主要方法是博弈论、最优控制和强化学习。" };
+  var DESC = { en: descMeta ? descMeta.getAttribute("content") : "", zh: "杨橹星，澳大利亚迪肯大学信息技术学院网络安全高级讲师。他为网络防御建立数学理论：怎样止住威胁蔓延，怎样战胜攻击者，怎样在失守之后恢复，主要方法是博弈论、最优控制和强化学习。" };
   var langBtn = document.getElementById("lang");
   function syncLang() {
     var l = lang();
@@ -2248,6 +2291,8 @@ h1,h2,h3,h4,.qq,.gt,.what,.lt,.pub-t,.case-k,.pub-note,.sub-h{text-wrap:balance}
     });
   }
   chips.forEach(function (c) { c.addEventListener("click", function () { filter(c.getAttribute("data-filter")); }); });
+  // "All n papers" under a contribution opens the list with that filter on.
+  [].forEach.call(document.querySelectorAll("[data-go]"), function (e) { e.addEventListener("click", function () { filter(e.getAttribute("data-go")); }); });
   function showPub(id) {
     var t = id && document.getElementById(id);
     if (!t || !t.classList.contains("pub")) return null;
