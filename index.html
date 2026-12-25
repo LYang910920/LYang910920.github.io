@@ -37,7 +37,7 @@
 @font-face{font-family:"LXY Serif";src:url("assets/fonts/serif-roman.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
 @font-face{font-family:"LXY Serif";src:url("assets/fonts/serif-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
 @font-face{font-family:"LXY Sans";src:url("assets/fonts/sans.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
-@font-face{font-family:"LXY Serif SC";src:url("assets/fonts/serif-sc.woff2?v=8676a4f1") format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+2E80-2FDF,U+3000-303F,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FE30-FE4F,U+FF00-FFEF}
+@font-face{font-family:"LXY Serif SC";src:url("assets/fonts/serif-sc.woff2?v=7814d105") format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+2E80-2FDF,U+3000-303F,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FE30-FE4F,U+FF00-FFEF}
 @font-face{font-family:"LXY Serif SC";src:url("assets/fonts/serif-sc-name.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+661F,U+6768,U+6A79}
 
 /* ---------- Tokens ---------- */
@@ -123,7 +123,7 @@ button{font:inherit;color:inherit}
 .cmp-row.you .cmp-name{color:var(--blue)}
 .cmp-note{margin:8px 0 0;font-size:.8125rem;line-height:1.55;color:var(--ink)}
 .fig.edit #plot{height:228px}
-#plot:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+#plot:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:2px}
 .seg .you:not([aria-pressed="true"]){color:var(--blue);font-weight:600}
 .seg .you:not([aria-pressed="true"])::before{content:"";display:inline-block;width:6px;height:6px;margin:0 6px 1px 0;border-radius:50%;background:var(--blue);animation:invite 1.8s var(--ease) 6}
 @keyframes invite{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--blue) 55%,transparent)}70%,100%{box-shadow:0 0 0 7px transparent}}
@@ -135,7 +135,8 @@ button{font:inherit;color:inherit}
 .cmp-h{display:flex;justify-content:space-between;gap:12px;font-size:.75rem;line-height:1.4;color:var(--ink-3);margin-bottom:6px}
 .cmp-h .zh{word-break:keep-all}
 .cmp-rows{display:grid;gap:2px}
-.cmp-row{display:grid;grid-template-columns:8.6rem minmax(0,1fr) 2.8rem;align-items:center;gap:10px;width:100%;min-height:28px;padding:2px 6px;margin:0 -6px;border:0;border-radius:6px;background:transparent;text-align:left;cursor:pointer;font-size:.8125rem;color:var(--ink-2)}
+.cmp-name{white-space:nowrap}
+.cmp-row{display:grid;grid-template-columns:9.8rem minmax(0,1fr) 2.8rem;align-items:center;gap:10px;width:100%;min-height:28px;padding:2px 6px;margin:0 -6px;border:0;border-radius:6px;background:transparent;text-align:left;cursor:pointer;font-size:.8125rem;color:var(--ink-2)}
 .cmp-row:hover{background:var(--panel)}
 .cmp-row[aria-pressed="true"]{background:var(--panel);color:var(--ink);font-weight:600}
 .cmp-row[aria-pressed="true"] .cmp-name::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ink);margin:0 7px 1px 0}
@@ -162,7 +163,7 @@ button{font:inherit;color:inherit}
 figcaption{margin-top:14px;font-size:.9375rem;line-height:1.55;color:var(--ink-2);max-width:70ch}
 :root[data-lang="zh"] figcaption{line-height:1.8}
 .fig-no{color:var(--ink);font-weight:600;font-variant-numeric:lining-nums}
-@media (max-width:640px){.cmp .tag{line-height:1.25}#net{aspect-ratio:4/3.6}.legend{right:8px}.cmp{padding-left:16px;padding-top:30px}.cmp-row{grid-template-columns:6.6rem minmax(0,1fr) 2.6rem}.cmp-g{display:none}}
+@media (max-width:640px){.cmp .tag{line-height:1.25}#net{aspect-ratio:4/3.6}.legend{right:8px}.cmp{padding-left:16px;padding-top:30px}.cmp-row{grid-template-columns:7.6rem minmax(0,1fr) 2.6rem}.cmp-g{display:none}}
 
 /* Fig. 2: scan schedule */
 .lab{font-family:var(--sans);font-size:11px;fill:var(--ink-3)}
@@ -251,6 +252,7 @@ figcaption{margin-top:14px;font-size:.9375rem;line-height:1.55;color:var(--ink-2
 .js svg.anim:not(.live) *{animation-play-state:paused!important}
 
 @media(max-width:560px){#f-dawn .zh.fbig{letter-spacing:.01em}}
+@media(max-width:384px){#f-dawn .zh.fbig{font-size:calc((100vw - 40px)/14.3)}}
 /* joint training, division of effort */
 .fz-fed .pt,.fz-fed .mo{fill:var(--surface);stroke:var(--rule);stroke-width:1.2}
 .fz-fed .pt.bad{fill:var(--crimson-w);stroke:color-mix(in srgb,var(--crimson) 45%,transparent)}
@@ -466,7 +468,7 @@ abbr[title]{text-decoration:none}
 .stage .fig{margin-top:clamp(40px,4.6vw,72px)}
 .stage .plate{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
 .stage .tag{left:0}
-.stage .fstat{left:18px;top:11px;font-size:.8125rem}
+.stage .fstat{left:26px;top:11px;font-size:.8125rem}
 .stage .legend{right:-9px;font-size:.8125rem}
 .js .lite .plot,.js .lite .cmp,.js .lite .seg,.js .lite .runs,.js .lite .tag,.fig:not(.lite) .cta,.fig:not(.lite) .txt,html:not(.js) .cta,html:not(.js) .txt{display:none}
 .lite #net#net{aspect-ratio:4/3.7}
@@ -709,10 +711,14 @@ address{margin-top:12px;font-style:normal;line-height:1.7;color:var(--ink-2)}
 .film{--k:5,8,12;--g:max(var(--gutter),(100% - 1500px)/2);position:relative;background:rgb(var(--k));color:#E8EDEF}
 /* a loop: the poster is the first picture of the file; the video lies over it as soon as it runs */
 .reel{position:relative;overflow:hidden;isolation:isolate;background:rgb(var(--k))}
-.reel img,.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* the picture begins 2px inside its box, under the opaque end of the shade: at fractional pixel ratios its outermost row would show as a thin line */
+.reel img,.reel video{position:absolute;left:0;top:2px;width:100%;height:calc(100% - 4px);object-fit:cover}
+.hero>.reel :is(img,video){top:0;height:calc(100% - 2px)}
+.dawn>.reel{background:linear-gradient(rgb(var(--n)) 50%,rgb(var(--p)) 50%)}
+@media (min-width:900px){:is(.ai,.recovery)>.reel :is(img,video){left:2px;width:calc(100% - 2px)}.social>.reel :is(img,video){width:calc(100% - 2px)}}
 .reel video{opacity:0;transition:opacity .4s linear}
 .reel video.on{opacity:1}
-.reel::after{content:"";position:absolute;inset:0;pointer-events:none}
+.reel::after{content:"";position:absolute;inset:-2px;pointer-events:none}
 /* the part of the picture that stays when it is cut to the shape of its place */
 .ai>.reel :is(img,video){object-position:50% 14%}
 .social>.reel :is(img,video){object-position:50% 72%}
@@ -807,7 +813,7 @@ address{margin-top:12px;font-style:normal;line-height:1.7;color:var(--ink-2)}
 :root[data-theme="dark"] .dawn{--p:16,23,29;--s:16,23,29;--h:16,23,29}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .dawn{--p:16,23,29;--s:16,23,29;--h:16,23,29}}
 .dawn>.reel{height:104vh;height:104svh}
-.dawn>.reel::before{content:"";position:absolute;inset:0 0 66%;z-index:1;pointer-events:none;mix-blend-mode:multiply;background:linear-gradient(180deg,#262E4A,#4E4F6B 10%,#716B89 20%,#9186A3 30%,#B2A5BF 42%,#CFC6D7 55%,#E9E6ED 70%,#F9F9FA 85%,#fff)}
+.dawn>.reel::before{content:"";position:absolute;inset:-2px -2px 66%;z-index:1;pointer-events:none;mix-blend-mode:multiply;background:linear-gradient(180deg,#262E4A,#4E4F6B 10%,#716B89 20%,#9186A3 30%,#B2A5BF 42%,#CFC6D7 55%,#E9E6ED 70%,#F9F9FA 85%,#fff)}
 .dawn>.reel::after{z-index:1;background:linear-gradient(180deg,rgba(var(--n),1) 0%,rgba(var(--n),.92) 3.6%,rgba(var(--n),.75) 6.9%,rgba(var(--n),.5) 10.5%,rgba(var(--n),.25) 14.1%,rgba(var(--n),.08) 17.4%,rgba(var(--n),0) 21%),linear-gradient(0deg,rgb(var(--p)) 2%,rgba(var(--h),.95) 9%,rgba(var(--h),.74) 17%,rgba(var(--s),.42) 27%,rgba(var(--s),.15) 37%,rgba(var(--s),0) 48%)}
 .film .dawn .fbig{position:relative;margin:-5vh max(var(--gutter),(100% - 1240px)/2 + var(--gutter)) 0;padding-bottom:clamp(2rem,8vh,6rem);max-width:21em;color:var(--ink);text-wrap:balance}
 /* the whole film, over the page */
@@ -969,9 +975,9 @@ address{margin-top:12px;font-style:normal;line-height:1.7;color:var(--ink-2)}
       <li><a href="https://scholar.google.com/citations?user=Nhd2-XEAAAAJ" aria-label="Google Scholar"><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg>Google Scholar</a></li>
       <li><a href="https://orcid.org/0000-0002-9229-5787" aria-label="ORCID"><svg class="i" aria-hidden="true"><use href="#i-orcid"/></svg>ORCID</a></li>
       <li><a href="https://dblp.org/pid/59/10736.html" aria-label="dblp"><svg class="i" aria-hidden="true"><use href="#i-db"/></svg>dblp</a></li>
-      <li><a href="https://experts.deakin.edu.au/43777-luxing-yang" aria-label="Deakin University profile"><svg class="i" aria-hidden="true"><use href="#i-uni"/></svg><span class="en">Deakin profile</span><span class="zh" lang="zh-Hans">迪肯个人主页</span></a></li>
+      <li><a href="https://experts.deakin.edu.au/43777-luxing-yang" aria-label="Deakin University profile" data-zh="迪肯个人主页"><svg class="i" aria-hidden="true"><use href="#i-uni"/></svg><span class="en">Deakin profile</span><span class="zh" lang="zh-Hans">迪肯个人主页</span></a></li>
     </ul>
-    <a class="fdown" href="#f-lead" aria-label="Scroll down"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+    <a class="fdown" href="#f-lead" aria-label="Scroll down" data-zh="向下滚动"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
   </section>
   <section class="fstep lead" id="f-lead">
     <p class="en fbig">Cyber attacks can <a class="fsrc" href="https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01">cause blackouts</a>, <a class="fsrc" href="https://cybermonitoringcentre.com/2025/10/22/cyber-monitoring-centre-statement-on-the-jaguar-land-rovercyber-incident-october-2025/">halt production for weeks</a> and <a class="fsrc" href="https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/">disrupt health care</a>. They affect national security, the economy and everyday life.</p>
@@ -1013,7 +1019,7 @@ address{margin-top:12px;font-style:normal;line-height:1.7;color:var(--ink-2)}
       <p class="zh fev" lang="zh-Hans">大型网络中的设备数量多，攻击方式变化快，仅靠人工难以及时发现和处置。</p>
       <p class="en fme">We used a large language model to detect new attacks, with F1 scores above 0.95 on every benchmark data set in the paper, and combined reinforcement learning with optimal control and game theory to contain malware. I now study multi-agent reinforcement learning, in which several agents defend one network together.</p>
       <p class="zh fme" lang="zh-Hans">我们用大语言模型检测新出现的攻击，在论文使用的各个基准数据集上，F1 值都超过 0.95；并把强化学习与最优控制、博弈论结合起来，抑制恶意软件传播。现在研究多智能体强化学习，使多个智能体协同防御同一个网络。</p>
-      <p class="frf"><span class="en"><a href="#pakdd-2025">PAKDD 2025</a>, <a href="#tifs-2024b">IEEE TIFS 2024</a>, <a href="#ins-2026">Inf. Sci. 2026</a></span><span class="zh" lang="zh-Hans"><a href="#pakdd-2025">PAKDD 2025</a>，<a href="#tifs-2024b">TIFS 2024</a>，<a href="#ins-2026">Inf. Sci. 2026</a></span></p>
+      <p class="frf"><span class="en"><span class="nw"><a href="#pakdd-2025">PAKDD 2025</a>,</span> <span class="nw"><a href="#tifs-2024b">IEEE TIFS 2024</a>,</span> <a href="#ins-2026">Inf. Sci. 2026</a></span><span class="zh" lang="zh-Hans"><span class="nw"><a href="#pakdd-2025">PAKDD 2025</a>，</span><span class="nw"><a href="#tifs-2024b">TIFS 2024</a>，</span><a href="#ins-2026">Inf. Sci. 2026</a></span></p>
       </div>
     </div>
   </section>
@@ -1025,7 +1031,7 @@ address{margin-top:12px;font-style:normal;line-height:1.7;color:var(--ink-2)}
     <p class="zh fev" lang="zh-Hans">高级持续性威胁（APT）长期潜伏、目标明确，背后常有国家支持。2015 年，攻击者在乌克兰供电公司的网络里潜伏半年多，<a class="fsrc" href="https://nsarchive.gwu.edu/sites/default/files/documents/3891751/SANS-and-Electricity-Information-Sharing-and.pdf">造成约 22.5 万用户停电</a>。</p>
     <p class="en fme">I built the first node-level epidemic models of APTs and was the first to study how to allocate resources for the response. In recent work on malicious insiders, our strategy yields an expected payoff 27.5% above the baselines.</p>
     <p class="zh fme" lang="zh-Hans">我建立了首个节点级 APT 传播模型，并最早研究了发现入侵后怎样分配响应资源。最近的博弈模型考虑了恶意内部人员，求出的策略使防御方的期望收益比基准策略高 27.5%。</p>
-    <p class="frf"><span class="en"><a href="#tdsc-2020">IEEE TDSC 2020</a>, <a href="#tifs-2023">TIFS 2023</a>, <a href="#tifs-2026">TIFS 2026</a></span><span class="zh" lang="zh-Hans"><a href="#tdsc-2020">IEEE TDSC 2020</a>，<a href="#tifs-2023">TIFS 2023</a>，<a href="#tifs-2026">TIFS 2026</a></span></p>
+    <p class="frf"><span class="en"><span class="nw"><a href="#tdsc-2020">IEEE TDSC 2020</a>,</span> <span class="nw"><a href="#tifs-2023">TIFS 2023</a>,</span> <a href="#tifs-2026">TIFS 2026</a></span><span class="zh" lang="zh-Hans"><span class="nw"><a href="#tdsc-2020">IEEE TDSC 2020</a>，</span><span class="nw"><a href="#tifs-2023">TIFS 2023</a>，</span><a href="#tifs-2026">TIFS 2026</a></span></p>
     </div>
   </section>
   <section class="fstep area malware" id="f-malware">
@@ -1036,7 +1042,7 @@ address{margin-top:12px;font-style:normal;line-height:1.7;color:var(--ink-2)}
     <p class="zh fev" lang="zh-Hans">2017 年，NotPetya 恶意软件在全球传播，<a class="fsrc" href="https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-25/">造成数十亿美元损失</a>。</p>
     <p class="en fme">I built node-level models of viruses with a latent stage and proved that, for given infection and cure rates, the network’s largest eigenvalue determines whether they die out fast, slowly or never. For two competing viruses, I showed when both die out and when one survives. I now study how to limit network traffic so that malware is stopped while patches still get through.</p>
     <p class="zh fme" lang="zh-Hans">我为有潜伏期的病毒建立了节点级传播模型，证明在感染率和治愈率给定时，病毒是很快消亡、逐渐消亡还是长期存在，取决于网络的最大特征值。对两种相互竞争的病毒，我给出了两者都消亡和只有一种存活的条件。现在研究怎样限制流量，既能阻止病毒传播，又不影响补丁分发。</p>
-    <p class="frf"><span class="en"><a href="#plos-2015">PLOS ONE 2015</a>, <a href="#tnse-2018">IEEE TNSE 2018</a></span><span class="zh" lang="zh-Hans"><a href="#plos-2015">PLOS ONE 2015</a>，<a href="#tnse-2018">IEEE TNSE 2018</a></span></p>
+    <p class="frf"><span class="en"><span class="nw"><a href="#plos-2015">PLOS ONE 2015</a>,</span> <a href="#tnse-2018">IEEE TNSE 2018</a></span><span class="zh" lang="zh-Hans"><span class="nw"><a href="#plos-2015">PLOS ONE 2015</a>，</span><a href="#tnse-2018">IEEE TNSE 2018</a></span></p>
     </div>
   </section>
   <section class="fstep area social" id="f-social">
@@ -1047,7 +1053,7 @@ address{margin-top:12px;font-style:normal;line-height:1.7;color:var(--ink-2)}
     <p class="zh fev" lang="zh-Hans">虚假信息影响选举、市场和公共卫生，许多网络攻击也从欺骗用户开始。</p>
     <p class="en fme">We computed when and how often to correct a rumor, and found that in the 12 hours after an intervention stops, emotion can nearly double its sharing. We built the first mathematical model of malware that exploits both human and technical weaknesses. I now study how to get corrections out in time.</p>
     <p class="zh fme" lang="zh-Hans">我们求出了发布澄清信息的最优时机和次数，并发现在停止干预后的 12 小时内，情绪能使谣言的转发量接近翻倍。有些恶意软件先欺骗用户，再入侵设备；我们首次在同一个模型里考虑人和技术两方面的弱点，统一安排补丁和培训。现在研究怎样让更正信息及时到达更多人。</p>
-    <p class="frf"><span class="en"><a href="#tnse-2024">IEEE TNSE 2024</a>, <a href="#tkde-2026">TKDE 2026</a>, <a href="#tifs-2025">TIFS 2025</a></span><span class="zh" lang="zh-Hans"><a href="#tnse-2024">IEEE TNSE 2024</a>，<a href="#tkde-2026">TKDE 2026</a>，<a href="#tifs-2025">TIFS 2025</a></span></p>
+    <p class="frf"><span class="en"><span class="nw"><a href="#tnse-2024">IEEE TNSE 2024</a>,</span> <span class="nw"><a href="#tkde-2026">TKDE 2026</a>,</span> <a href="#tifs-2025">TIFS 2025</a></span><span class="zh" lang="zh-Hans"><span class="nw"><a href="#tnse-2024">IEEE TNSE 2024</a>，</span><span class="nw"><a href="#tkde-2026">TKDE 2026</a>，</span><a href="#tifs-2025">TIFS 2025</a></span></p>
     </div>
   </section>
   <section class="fstep area recovery" id="f-recovery">
@@ -1058,7 +1064,7 @@ address{margin-top:12px;font-style:normal;line-height:1.7;color:var(--ink-2)}
     <p class="zh fev" lang="zh-Hans">2025 年，英国发生的一次网络攻击<a class="fsrc" href="https://cybermonitoringcentre.com/2025/10/22/cyber-monitoring-centre-statement-on-the-jaguar-land-rovercyber-incident-october-2025/">造成约 19 亿英镑的经济损失</a>。攻击难以完全避免，因此网络防御除了预防，还需要检测、响应和恢复。</p>
     <p class="en fme">I use optimal control and game theory to study how to divide limited resources among these measures so that attack losses plus defense costs are as small as possible. This has produced optimal strategies for patching, security training, quarantine, repair and backup. I now study strategies that run in stages and are easy to carry out, and recovery during an ongoing attack.</p>
     <p class="zh fme" lang="zh-Hans">防御资源有限，我用最优控制和博弈论研究怎样在各个环节之间分配资源，使攻击损失与防御成本之和最小，已得到补丁、安全培训、隔离、修复和备份的优化策略。现在研究便于执行的分阶段策略，以及攻击持续期间的系统恢复。</p>
-    <p class="frf"><span class="en"><a href="#tifs-2019">IEEE TIFS 2019</a>, <a href="#tsmc-2021">TSMC 2021</a>, <a href="#tnse-2021">TNSE 2021</a>, <a href="#tifs-2025">TIFS 2025</a></span><span class="zh" lang="zh-Hans"><a href="#tifs-2019">IEEE TIFS 2019</a>，<a href="#tsmc-2021">TSMC 2021</a>，<a href="#tnse-2021">TNSE 2021</a>，<a href="#tifs-2025">TIFS 2025</a></span></p>
+    <p class="frf"><span class="en"><span class="nw"><a href="#tifs-2019">IEEE TIFS 2019</a>,</span> <span class="nw"><a href="#tsmc-2021">TSMC 2021</a>,</span> <span class="nw"><a href="#tnse-2021">TNSE 2021</a>,</span> <a href="#tifs-2025">TIFS 2025</a></span><span class="zh" lang="zh-Hans"><span class="nw"><a href="#tifs-2019">IEEE TIFS 2019</a>，</span><span class="nw"><a href="#tsmc-2021">TSMC 2021</a>，</span><span class="nw"><a href="#tnse-2021">TNSE 2021</a>，</span><a href="#tifs-2025">TIFS 2025</a></span></p>
     </div>
   </section>
   <section class="fstep dawn" id="f-dawn">
@@ -2071,7 +2077,7 @@ address{margin-top:12px;font-style:normal;line-height:1.7;color:var(--ink-2)}
   </div>
 </footer>
 
-<script src="assets/film/film.js?v=24e0fce8" defer></script>
+<script src="assets/film/film.js?v=d06ba5aa" defer></script>
 <script>
 (function () {
   "use strict";

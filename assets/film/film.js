@@ -57,13 +57,21 @@
   function failed() { if (busy) { vid.hidden = true; link.hidden = false; link.focus(); } }
   function show(a) {
     var zh = root.getAttribute("data-lang") === "zh", url = a.href.replace(/film-(en|zh)-[hv]/, "film-" + (zh ? "zh" : "en") + "-" + (window.innerHeight > window.innerWidth ? "v" : "h"));
-    from = a; busy = true; sync(); root.classList.add("cine-on"); try { history.pushState({ cine: 1 }, ""); } catch (e) {}
+    from = a; busy = true; sync(); root.classList.add("cine-on");
+    try { history.scrollRestoration = "manual"; history.pushState({ cine: 1 }, ""); } catch (e) {}      // "manual": going back must not scroll the page
     link.href = url; link.hidden = true; vid.hidden = false; vid.src = url; dlg.showModal(); vid.focus({ preventScroll: true });
     var p = vid.play(); if (p) p.catch(function (e) { if (e && e.name === "NotSupportedError") failed(); });
   }
   vid.addEventListener("error", failed);
   dlg.querySelector(".cx").addEventListener("click", function () { dlg.close(); });
-  window.addEventListener("popstate", function () { if (dlg.open) dlg.close(); });      // "back" on a phone closes the film, not the page
+  window.addEventListener("popstate", function () {
+    if (dlg.open) dlg.close();                                  // "back" on a phone closes the film, not the page
+    if (history.state && history.state.cine) return;
+    setTimeout(function () {                                    // the browser looks at this setting right after the event
+      try { history.scrollRestoration = "auto"; } catch (e) {}
+      if (from && document.activeElement === document.body) from.focus({ preventScroll: true });
+    }, 120);
+  });
   dlg.addEventListener("close", function () {
     if (history.state && history.state.cine) history.back();
     busy = false; vid.pause(); vid.removeAttribute("src"); vid.load(); root.classList.remove("cine-on"); sync();
